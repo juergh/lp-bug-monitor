@@ -2237,11 +2237,11 @@
     },
     "2163514": {
       "date_created": "2026-08-14T17:30:24.440732+00:00",
-      "date_last_updated": "2026-10-16T12:12:19.260106+00:00",
+      "date_last_updated": "2026-11-30T11:52:22.541576+00:00",
       "has_activity_after_incomplete": false,
       "id": 2163514,
-      "last_activity_summary": "affects: linux-firmware-mediatek (Ubuntu) by juergh",
-      "last_activity_time": "2026-10-16T12:12:19.260106+00:00",
+      "last_activity_summary": "linux-firmware-mediatek (Ubuntu Noble): status: Confirmed by janitor",
+      "last_activity_time": "2026-11-30T11:52:22.541576+00:00",
       "owner": "David Pineau",
       "package": "linux-firmware-mediatek",
       "packages": [
@@ -2263,7 +2263,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": null,
-          "status": "New",
+          "status": "Confirmed",
           "target": "linux-firmware-mediatek (Ubuntu)",
           "target_display": "linux-firmware-mediatek (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-mediatek/+bug/2163514"
@@ -2275,7 +2275,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "noble",
-          "status": "New",
+          "status": "Confirmed",
           "target": "linux-firmware-mediatek (Ubuntu Noble)",
           "target_display": "linux-firmware-mediatek (Ubuntu Noble)",
           "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-firmware-mediatek/+bug/2163514"
@@ -3810,11 +3810,11 @@
     },
     "2170529": {
       "date_created": "2026-10-12T06:33:54.148237+00:00",
-      "date_last_updated": "2026-11-26T05:56:04.585770+00:00",
+      "date_last_updated": "2026-11-30T08:59:22.791778+00:00",
       "has_activity_after_incomplete": false,
       "id": 2170529,
-      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble verification-done-resolute by 0xff07",
-      "last_activity_time": "2026-11-26T05:56:04.585770+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble verification-done-resolute verification-done-stonking by 0xff07",
+      "last_activity_time": "2026-11-30T08:59:22.791778+00:00",
       "owner": "Leo Lin",
       "package": "linux-firmware-amd-graphics",
       "packages": [
@@ -3824,7 +3824,8 @@
         "kernel-daily-bug",
         "linux-firmware-daily-bug",
         "verification-done-noble",
-        "verification-done-resolute"
+        "verification-done-resolute",
+        "verification-done-stonking"
       ],
       "tasks": [
         {
@@ -3865,12 +3866,12 @@
         },
         {
           "assignee": null,
-          "date_closed": "2026-11-25T16:33:36.533470+00:00",
+          "date_closed": null,
           "date_created": "2026-11-25T16:32:36.592773+00:00",
           "importance": "Undecided",
-          "is_complete": true,
+          "is_complete": false,
           "series": "noble",
-          "status": "Invalid",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-amd-graphics (Ubuntu Noble)",
           "target_display": "linux-firmware-hwe-amd-graphics (Ubuntu Noble)",
           "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-firmware-hwe-amd-graphics/+bug/2170529"
@@ -3894,7 +3895,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-amd-graphics (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-amd-graphics (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-amd-graphics/+bug/2170529"
@@ -3913,12 +3914,12 @@
         },
         {
           "assignee": null,
-          "date_closed": "2026-11-25T16:33:38.877904+00:00",
+          "date_closed": null,
           "date_created": "2026-11-25T16:32:36.592773+00:00",
           "importance": "Undecided",
-          "is_complete": true,
+          "is_complete": false,
           "series": "stonking",
-          "status": "Invalid",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-amd-graphics (Ubuntu Stonking)",
           "target_display": "linux-firmware-hwe-amd-graphics (Ubuntu Stonking)",
           "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-hwe-amd-graphics/+bug/2170529"
@@ -4527,6 +4528,175 @@
       ],
       "title": "Intel Wi-Fi 7 firmware error and call trace at boot on Dell systems",
       "web_link": "https://bugs.launchpad.net/bugs/2173720"
+    },
+    "2173725": {
+      "date_created": "2026-11-09T07:27:53.183226+00:00",
+      "date_last_updated": "2026-11-30T15:14:53.433677+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2173725,
+      "last_activity_summary": "amd64-microcode (Ubuntu Tenacious): assignee: AceLan Kao (acelankao) by acelankao",
+      "last_activity_time": "2026-11-30T15:14:53.433677+00:00",
+      "owner": "Leo Lin",
+      "package": "linux-firmware-amd-misc",
+      "packages": [
+        "linux-firmware-amd-misc"
+      ],
+      "tags": [
+        "jira-somerville-5015",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
+        "oem-priority",
+        "originate-from-2170610",
+        "somerville"
+      ],
+      "tasks": [
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-12T12:36:18.059414+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu)",
+          "target_display": "amd64-microcode (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-12T12:36:35.525528+00:00",
+          "date_created": "2026-11-09T07:28:57.557336+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": null,
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:55.411320+00:00",
+          "date_created": "2026-11-09T07:27:53.183226+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": null,
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu)",
+          "target_display": "linux-oem-7.3 (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Resolute)",
+          "target_display": "amd64-microcode (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:19.435247+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "resolute",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Resolute)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-oem-7.3 (Ubuntu Resolute)",
+          "target_display": "linux-oem-7.3 (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Stonking)",
+          "target_display": "amd64-microcode (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:06.338803+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "stonking",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Stonking)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:37.895200+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "stonking",
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu Stonking)",
+          "target_display": "linux-oem-7.3 (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Tenacious)",
+          "target_display": "amd64-microcode (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-12T12:36:35.525528+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "tenacious",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Tenacious)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:55.411320+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "tenacious",
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu Tenacious)",
+          "target_display": "linux-oem-7.3 (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-oem-7.3/+bug/2173725"
+        }
+      ],
+      "title": "[SRU] Update Zen6 PMF support for firmware changes",
+      "web_link": "https://bugs.launchpad.net/bugs/2173725"
     },
     "2173838": {
       "date_created": "2026-11-10T06:53:22.109455+00:00",
@@ -5214,11 +5384,11 @@
     },
     "2178400": {
       "date_created": "2026-11-30T05:34:05.796293+00:00",
-      "date_last_updated": "2026-11-30T05:34:30.929494+00:00",
+      "date_last_updated": "2026-11-30T06:09:42.013721+00:00",
       "has_activity_after_incomplete": false,
       "id": 2178400,
-      "last_activity_summary": "attachment added: SOMERVILLE-4794-resolute-0004-cirrus-cs35l57-Add-firmware-for-Cirrus-Amps-for-some.patch https://bugs.launchpad.net/bugs/2178400/+attachment/6022185/+files/SOMERVILLE-4794-resolute-0004-cirrus-cs35l57-Add-firmware-for-Cirrus-Amps-for-some.patch by hwe-oem-bot",
-      "last_activity_time": "2026-11-30T05:34:30.929494+00:00",
+      "last_activity_summary": "linux-firmware (Ubuntu): status: Invalid by acelankao",
+      "last_activity_time": "2026-11-30T06:09:42.013721+00:00",
       "owner": "HWE oem bot",
       "package": "linux-firmware",
       "packages": [
@@ -5233,22 +5403,46 @@
       "tasks": [
         {
           "assignee": null,
-          "date_closed": null,
+          "date_closed": "2026-11-30T06:09:40.236235+00:00",
           "date_created": "2026-11-30T05:34:05.796293+00:00",
           "importance": "Undecided",
-          "is_complete": false,
+          "is_complete": true,
           "series": null,
-          "status": "New",
+          "status": "Invalid",
           "target": "linux-firmware (Ubuntu)",
           "target_display": "linux-firmware (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware/+bug/2178400"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-30T06:09:07.378191+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "In Progress",
+          "target": "linux-firmware (Ubuntu Resolute)",
+          "target_display": "linux-firmware (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware/+bug/2178400"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-30T06:09:07.378191+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "In Progress",
+          "target": "linux-firmware (Ubuntu Stonking)",
+          "target_display": "linux-firmware (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware/+bug/2178400"
         }
       ],
       "title": "Audio does not work on Dell Intel NVL-H systems: Cirrus SDCA firmware missing",
       "web_link": "https://bugs.launchpad.net/bugs/2178400"
     }
   },
-  "last_scan_utc": "2026-11-30T06:04:29.755284+00:00",
+  "last_scan_utc": "2026-11-30T20:47:39.693677+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
