@@ -1857,11 +1857,11 @@
     },
     "2160682": {
       "date_created": "2026-07-15T07:33:52.713471+00:00",
-      "date_last_updated": "2026-11-22T15:36:23.464560+00:00",
+      "date_last_updated": "2026-12-01T06:39:23.056593+00:00",
       "has_activity_after_incomplete": true,
       "id": 2160682,
-      "last_activity_summary": "linux-firmware-intel-wireless (Ubuntu): status: Fix Released by tjaalton",
-      "last_activity_time": "2026-11-22T15:36:23.464560+00:00",
+      "last_activity_summary": "tags: jira-somerville-5132 kernel-daily-bug linux-firmware-daily-bug verification-done-stonking by vicamo",
+      "last_activity_time": "2026-12-01T06:39:23.056593+00:00",
       "owner": "You-Sheng Yang",
       "package": "linux-firmware-intel-wireless",
       "packages": [
@@ -1870,7 +1870,8 @@
       "tags": [
         "jira-somerville-5132",
         "kernel-daily-bug",
-        "linux-firmware-daily-bug"
+        "linux-firmware-daily-bug",
+        "verification-done-stonking"
       ],
       "tasks": [
         {
@@ -4529,175 +4530,6 @@
       "title": "Intel Wi-Fi 7 firmware error and call trace at boot on Dell systems",
       "web_link": "https://bugs.launchpad.net/bugs/2173720"
     },
-    "2173725": {
-      "date_created": "2026-11-09T07:27:53.183226+00:00",
-      "date_last_updated": "2026-11-30T15:14:53.433677+00:00",
-      "has_activity_after_incomplete": false,
-      "id": 2173725,
-      "last_activity_summary": "amd64-microcode (Ubuntu Tenacious): assignee: AceLan Kao (acelankao) by acelankao",
-      "last_activity_time": "2026-11-30T15:14:53.433677+00:00",
-      "owner": "Leo Lin",
-      "package": "linux-firmware-amd-misc",
-      "packages": [
-        "linux-firmware-amd-misc"
-      ],
-      "tags": [
-        "jira-somerville-5015",
-        "kernel-daily-bug",
-        "linux-firmware-daily-bug",
-        "oem-priority",
-        "originate-from-2170610",
-        "somerville"
-      ],
-      "tasks": [
-        {
-          "assignee": "AceLan Kao",
-          "date_closed": null,
-          "date_created": "2026-11-12T12:36:18.059414+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": null,
-          "status": "In Progress",
-          "target": "amd64-microcode (Ubuntu)",
-          "target_display": "amd64-microcode (Ubuntu)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/+source/amd64-microcode/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-12T12:36:35.525528+00:00",
-          "date_created": "2026-11-09T07:28:57.557336+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": null,
-          "status": "Invalid",
-          "target": "linux-firmware-amd-misc (Ubuntu)",
-          "target_display": "linux-firmware-amd-misc (Ubuntu)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-amd-misc/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-17T05:51:55.411320+00:00",
-          "date_created": "2026-11-09T07:27:53.183226+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": null,
-          "status": "Invalid",
-          "target": "linux-oem-7.3 (Ubuntu)",
-          "target_display": "linux-oem-7.3 (Ubuntu)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-oem-7.3/+bug/2173725"
-        },
-        {
-          "assignee": "AceLan Kao",
-          "date_closed": null,
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": "resolute",
-          "status": "In Progress",
-          "target": "amd64-microcode (Ubuntu Resolute)",
-          "target_display": "amd64-microcode (Ubuntu Resolute)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/amd64-microcode/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-17T05:51:19.435247+00:00",
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "resolute",
-          "status": "Invalid",
-          "target": "linux-firmware-amd-misc (Ubuntu Resolute)",
-          "target_display": "linux-firmware-amd-misc (Ubuntu Resolute)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-amd-misc/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": null,
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": "resolute",
-          "status": "New",
-          "target": "linux-oem-7.3 (Ubuntu Resolute)",
-          "target_display": "linux-oem-7.3 (Ubuntu Resolute)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-oem-7.3/+bug/2173725"
-        },
-        {
-          "assignee": "AceLan Kao",
-          "date_closed": null,
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": "stonking",
-          "status": "In Progress",
-          "target": "amd64-microcode (Ubuntu Stonking)",
-          "target_display": "amd64-microcode (Ubuntu Stonking)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/amd64-microcode/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-17T05:51:06.338803+00:00",
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "stonking",
-          "status": "Invalid",
-          "target": "linux-firmware-amd-misc (Ubuntu Stonking)",
-          "target_display": "linux-firmware-amd-misc (Ubuntu Stonking)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-amd-misc/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-17T05:51:37.895200+00:00",
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "stonking",
-          "status": "Invalid",
-          "target": "linux-oem-7.3 (Ubuntu Stonking)",
-          "target_display": "linux-oem-7.3 (Ubuntu Stonking)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-oem-7.3/+bug/2173725"
-        },
-        {
-          "assignee": "AceLan Kao",
-          "date_closed": null,
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": "tenacious",
-          "status": "In Progress",
-          "target": "amd64-microcode (Ubuntu Tenacious)",
-          "target_display": "amd64-microcode (Ubuntu Tenacious)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/amd64-microcode/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-12T12:36:35.525528+00:00",
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "tenacious",
-          "status": "Invalid",
-          "target": "linux-firmware-amd-misc (Ubuntu Tenacious)",
-          "target_display": "linux-firmware-amd-misc (Ubuntu Tenacious)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-firmware-amd-misc/+bug/2173725"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-17T05:51:55.411320+00:00",
-          "date_created": "2026-11-17T05:50:49.006251+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "tenacious",
-          "status": "Invalid",
-          "target": "linux-oem-7.3 (Ubuntu Tenacious)",
-          "target_display": "linux-oem-7.3 (Ubuntu Tenacious)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-oem-7.3/+bug/2173725"
-        }
-      ],
-      "title": "[SRU] Update Zen6 PMF support for firmware changes",
-      "web_link": "https://bugs.launchpad.net/bugs/2173725"
-    },
     "2173838": {
       "date_created": "2026-11-10T06:53:22.109455+00:00",
       "date_last_updated": "2026-11-26T03:32:19.467015+00:00",
@@ -5121,11 +4953,11 @@
     },
     "2174563": {
       "date_created": "2026-11-16T06:12:39.029186+00:00",
-      "date_last_updated": "2026-11-25T06:46:35.711726+00:00",
+      "date_last_updated": "2026-12-01T07:08:17.548245+00:00",
       "has_activity_after_incomplete": false,
       "id": 2174563,
-      "last_activity_summary": "tags: jira-somerville-4786 kernel-daily-bug linux-firmware-daily-bug oem-priority somerville verification-done-stonking by acelankao",
-      "last_activity_time": "2026-11-25T06:46:35.711726+00:00",
+      "last_activity_summary": "description: [Impact]\nMediaTek is dropping the wireless-regdb dependency on new platforms. The mt76 driver already has the code for it (self-managed regulatory mode, 802.11d). The MT7922 firmware in the archive has no regulatory (CLC) data for that code, so the mode never turns on.\n\nOn Dell systems with MediaTek MT7922 modules, country channel and power limits come only from wireless-regdb. This blocks the feature on the new platforms.\n\nThe kernel side is already in v7.3. Only the firmware is missing.\n\nFirmware in the archive today:\n\u00a0\u00a0mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin       Version: 20260224103145a\n\u00a0\u00a0mediatek/WIFI_RAM_CODE_MT7922_1.bin              Version: 20260224103233\n\u00a0\u00a0mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin  Version: 20260605184651a\n\u00a0\u00a0mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin       Version: 20260605184805\n\nThe MT7922 RAM code only has CLC records with index 0. It has no index 3 (regulatory) record.\n\n[Fix]\nUpdate the MT7922 and MT7925 firmware files to the latest MediaTek releases.\n\nMT7922:\n\u00a0\u00a0mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin  Version: 20261027203145a\n\u00a0\u00a0mediatek/WIFI_RAM_CODE_MT7922_1.bin         Version: 20261027203227\n\nMT7925:\n\u00a0\u00a0mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin  Version: 20261016232915a\n\u00a0\u00a0mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin       Version: 20261016233029\n\nThe new MT7922 RAM code adds CLC records with index 3. The driver uses them as MT792x_CLC_REGD.\n\nUpstream linux-firmware commits, all in main (tag in parentheses):\nMT7922, in order:\n\u00a0\u00a01a2f6aca3c9c linux-firmware: update firmware for MT7922 WiFi device (20260622)\n\u00a0\u00a03ea09d09ebc5 linux-firmware: update firmware for MT7922 WiFi device (20260810, first with index 3 records)\n\u00a0\u00a02452612955cd linux-firmware: update firmware for MT7922 WiFi device (20261124)\nMT7925, in order:\n\u00a0\u00a03c11e660d3a8 linux-firmware: update firmware for MT7925 WiFi device (20260910)\n\u00a0\u00a05a3f625f2e9d linux-firmware: update firmware for MT7925 WiFi device (20261124)\n\nAll five are cherry-picked in this order. The file sizes change from one update to the next, so the intermediate ones are taken too. That keeps the history the same as upstream.\n\nDriver patches (already in v7.3):\n\u00a0\u00a09b80bd9cab40 wifi: mt76: mt7921: add regulatory wiphy self manager support\n\u00a0\u00a01f83a8378eb2 wifi: mt76: mt7921: refactor regd update to fix recursive mutex deadlock\n\u00a0\u00a01a296bfd3e77 wifi: mt76: mt7921: skip unknown CLC firmware records (v7.3-rc3)\nPatch series:\n\u00a0\u00a0https://patchwork.kernel.<email address hidden>/\n\n[Test Plan]\nInstall the updated linux-firmware-mediatek on a system with an MT7922 card (and one with an MT7925 card). Boot the oem-7.3 kernel.\n\n1. Check the firmware loaded:\n$ sudo dmesg | grep -iE 'mt7921e|mt7925e'\nWithout patch: build time of the old firmware (MT7922: 2026-02-24).\nWith patch: MT7922 patch build 20261027203145a, RAM build 20261027203227. MT7925 patch build 20261016232915a, RAM build 20261016233029.\n\n2. Check the regulatory mode (MT7922):\n$ iw reg get\nWithout patch: country and rules come from wireless-regdb.\nWith patch: the phy is listed as \"self-managed\" with rules from the firmware.\n\n3. Check the card still works (both cards):\n$ nmcli device wifi connect <ssid> password <pw>\n$ ping -c 10 <gateway>\nWith patch: it connects and there are no firmware errors in dmesg.\n\n[Where problems could occur]\nCould break the mt7921e and mt7925e WiFi drivers (MediaTek MCU and RAM firmware).\n\nIf the new firmware is bad, the card could fail to load it. The wlan interface would then be missing. dmesg would show \"Failed to start patch\" or a firmware init error.\n\nSelf-managed mode changes where the country rules come from. If the new data is wrong, valid 5 GHz or 6 GHz channels could be hidden. Channels the country does not allow could also show up.\n\nKernels without the CLC record check can break with this firmware. The new RAM code has index 3 records. Drivers without the bounds check write past the end of phy->clc[] (3 entries) or fail to probe. 7.0 stable kernels need d98cfccb739c \"skip unknown CLC firmware records\". Our 7.0.14 tree has it. Older flavors (6.17 and older) have not been checked.\n\nThe same files are used by other MT7921/MT7922 and MT7925 cards, so all of them get the new firmware. by acelankao",
+      "last_activity_time": "2026-12-01T07:08:17.548245+00:00",
       "owner": "AceLan Kao",
       "package": "linux-firmware-mediatek",
       "packages": [
@@ -5171,13 +5003,13 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "stonking",
-          "status": "Fix Committed",
+          "status": "In Progress",
           "target": "linux-firmware-mediatek (Ubuntu Stonking)",
           "target_display": "linux-firmware-mediatek (Ubuntu Stonking)",
           "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-mediatek/+bug/2174563"
         }
       ],
-      "title": "MediaTek MT7922 WiFi regulatory domain not self-managed, firmware too old",
+      "title": "MediaTek MT7922 and MT7925 WiFi cards do not use firmware regulatory data",
       "web_link": "https://bugs.launchpad.net/bugs/2174563"
     },
     "2175562": {
@@ -5347,11 +5179,11 @@
     },
     "2176148": {
       "date_created": "2026-11-26T04:52:19.932692+00:00",
-      "date_last_updated": "2026-11-26T23:01:06.219242+00:00",
+      "date_last_updated": "2026-12-01T10:38:07.131891+00:00",
       "has_activity_after_incomplete": false,
       "id": 2176148,
-      "last_activity_summary": "tags: amd64 apport-bug kernel-daily-bug linux-firmware-daily-bug resolute wayland-session by ubuntu-kernel-bot",
-      "last_activity_time": "2026-11-26T23:01:06.219242+00:00",
+      "last_activity_summary": "linux-firmware (Ubuntu): status: Triaged by agherzan",
+      "last_activity_time": "2026-12-01T10:38:07.131891+00:00",
       "owner": "Karol Adamiak",
       "package": "linux-firmware",
       "packages": [
@@ -5367,13 +5199,13 @@
       ],
       "tasks": [
         {
-          "assignee": null,
+          "assignee": "Canonical Kernel Team",
           "date_closed": null,
           "date_created": "2026-11-26T04:52:19.932692+00:00",
-          "importance": "Undecided",
+          "importance": "Medium",
           "is_complete": false,
           "series": null,
-          "status": "New",
+          "status": "Triaged",
           "target": "linux-firmware (Ubuntu)",
           "target_display": "linux-firmware (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware/+bug/2176148"
@@ -5384,11 +5216,11 @@
     },
     "2178400": {
       "date_created": "2026-11-30T05:34:05.796293+00:00",
-      "date_last_updated": "2026-11-30T06:09:42.013721+00:00",
+      "date_last_updated": "2026-11-30T23:02:16.465140+00:00",
       "has_activity_after_incomplete": false,
       "id": 2178400,
-      "last_activity_summary": "linux-firmware (Ubuntu): status: Invalid by acelankao",
-      "last_activity_time": "2026-11-30T06:09:42.013721+00:00",
+      "last_activity_summary": "tags: jira-somerville-4794 kernel-daily-bug linux-firmware-daily-bug oem-priority resolute somerville by ubuntu-kernel-bot",
+      "last_activity_time": "2026-11-30T23:02:16.465140+00:00",
       "owner": "HWE oem bot",
       "package": "linux-firmware",
       "packages": [
@@ -5396,6 +5228,8 @@
       ],
       "tags": [
         "jira-somerville-4794",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
         "oem-priority",
         "resolute",
         "somerville"
@@ -5442,7 +5276,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2178400"
     }
   },
-  "last_scan_utc": "2026-11-30T20:47:39.693677+00:00",
+  "last_scan_utc": "2026-12-01T14:11:50.010240+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
