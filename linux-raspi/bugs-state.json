@@ -1045,11 +1045,11 @@
     },
     "2162033": {
       "date_created": "2026-07-29T06:22:14.653878+00:00",
-      "date_last_updated": "2026-11-15T11:05:33.969720+00:00",
+      "date_last_updated": "2026-12-02T03:23:27.899564+00:00",
       "has_activity_after_incomplete": false,
       "id": 2162033,
-      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Resolute) by juergh",
-      "last_activity_time": "2026-11-15T11:05:33.969720+00:00",
+      "last_activity_summary": "attachment added: Output from lspci -vvnn after the Dec. 01 failure https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2162033/+attachment/6022714/+files/lspci.txt by bpmartin20",
+      "last_activity_time": "2026-12-02T03:23:27.899564+00:00",
       "owner": "Vito Giarrusso",
       "package": "linux-raspi",
       "packages": [
@@ -1609,7 +1609,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2173959"
     }
   },
-  "last_scan_utc": "2026-12-01T14:15:39.144257+00:00",
+  "last_scan_utc": "2026-12-02T13:38:39.051961+00:00",
   "packages": [
     "linux-raspi"
   ]
