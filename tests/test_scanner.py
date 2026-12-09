@@ -3,17 +3,23 @@
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, PropertyMock
+
+import pytest
 
 from lp_bug_monitor.scanner import (
+    ALL_LAUNCHPAD_STATUSES,
     BugRecord,
     TaskRecord,
+    build_fallback_task_records,
     detect_activity_after_incomplete,
     extract_bug_record,
     extract_package_name,
     extract_series_name,
     prune_stale_bugs,
+    scan_full,
     scan_incremental,
+    short_error,
 )
 
 
@@ -826,3 +832,199 @@ def test_scan_incremental_prunes_existing_bug_tagged_kernel_release_tracking():
     assert "500" not in updated
     assert len(updated) == 0
     lp_mock.load.assert_called_once_with("/bugs/500")
+
+
+class UnreadableTasks:
+    """Stand-in for a bug_tasks collection that Launchpad refuses to serve anonymously."""
+
+    def __iter__(self):
+        raise Exception(
+            "HTTP Error 401: Unauthorized\nResponse body:\n"
+            "b\"(<Person ubuntu-advantage (ubuntu-advantage)>, 'name', 'launchpad.LimitedView')\""
+        )
+
+
+def make_unreadable_bug(bug_id: int) -> MagicMock:
+    """Build a bug whose full task list raises (e.g. CVE tracker bugs with private ESM tasks)."""
+    bug = MagicMock()
+    bug.id = bug_id
+    bug.title = f"CVE-2026-{bug_id}"
+    bug.web_link = f"https://bugs.launchpad.net/bugs/{bug_id}"
+    bug.duplicate_of_link = None
+    bug.bug_tasks = UnreadableTasks()
+    bug.activity = []
+    bug.date_created = datetime.now(UTC)
+    bug.date_last_updated = datetime.now(UTC)
+    bug.date_last_message = None
+    bug.owner = None
+    bug.tags = []
+    return bug
+
+
+def test_short_error_returns_first_line():
+    assert short_error(Exception("HTTP Error 401: Unauthorized\nResponse headers:\n---")) == (
+        "HTTP Error 401: Unauthorized"
+    )
+    assert short_error(Exception("")) == "Exception"
+
+
+def test_extract_bug_record_uses_fallback_tasks_when_task_list_unreadable():
+    bug = make_unreadable_bug(700)
+    fallback = [
+        make_lp_task("linux-raspi (Ubuntu)", "Deferred", False),
+        make_lp_task("linux-raspi (Ubuntu Noble)", "New", False),
+    ]
+
+    record = extract_bug_record(bug, {"linux-raspi"}, fallback_tasks=fallback)
+
+    assert record is not None
+    assert record.packages == ["linux-raspi"]
+    assert sorted(t.target for t in record.tasks) == ["linux-raspi (Ubuntu Noble)", "linux-raspi (Ubuntu)"]
+    assert record.open_series == ["noble"]
+
+
+def test_extract_bug_record_fallback_all_closed_returns_none():
+    bug = make_unreadable_bug(701)
+    fallback = [make_lp_task("linux-raspi (Ubuntu)", "Fix Released", True)]
+
+    assert extract_bug_record(bug, {"linux-raspi"}, fallback_tasks=fallback) is None
+
+
+def test_extract_bug_record_raises_without_fallback():
+    bug = make_unreadable_bug(702)
+    with pytest.raises(Exception, match="401"):
+        extract_bug_record(bug, {"linux-raspi"})
+
+
+def test_build_fallback_task_records_dedupes_and_later_wins():
+    stored = TaskRecord(
+        target="linux-raspi (Ubuntu)", target_display="linux-raspi (Ubuntu)", status="New", is_complete=False
+    )
+    fresh = make_lp_task("linux-raspi (Ubuntu)", "Triaged", False)
+    upstream = make_lp_task("linux", "New", False)
+    upstream.web_link = "https://bugs.launchpad.net/linux/+bug/1"
+
+    records = build_fallback_task_records([stored, fresh, upstream])
+
+    assert len(records) == 1
+    assert records[0].status == "Triaged"
+
+
+def test_scan_full_keeps_bug_with_unreadable_task_list():
+    ubuntu_mock = MagicMock()
+    sp_mock = MagicMock()
+    ubuntu_mock.getSourcePackage.return_value = sp_mock
+    ubuntu_mock.getSeries.return_value = None
+
+    bug = make_unreadable_bug(710)
+    search_task = make_lp_task("linux-raspi (Ubuntu)", "Deferred", False)
+    search_task.bug = bug
+    sp_mock.searchTasks.return_value = [search_task]
+
+    results = scan_full(ubuntu=ubuntu_mock, packages=["linux-raspi"], series_list=[])
+
+    assert "710" in results
+    assert [t["status"] for t in results["710"]["tasks"]] == ["Deferred"]
+
+
+def test_scan_full_skips_failing_bug_and_keeps_others():
+    ubuntu_mock = MagicMock()
+    sp_mock = MagicMock()
+    ubuntu_mock.getSourcePackage.return_value = sp_mock
+    ubuntu_mock.getSeries.return_value = None
+
+    broken_bug = make_unreadable_bug(720)
+    broken_task = MagicMock()
+    broken_task.bug = broken_bug
+    # Fallback task conversion fails too
+    broken_task.bug_target_name = "linux-raspi (Ubuntu)"
+    type(broken_task).status = PropertyMock(side_effect=RuntimeError("boom"))
+
+    good_bug = make_unreadable_bug(721)
+    good_bug.bug_tasks = [make_lp_task("linux-raspi (Ubuntu)", "New", False)]
+    good_task = MagicMock()
+    good_task.bug = good_bug
+
+    sp_mock.searchTasks.return_value = [broken_task, good_task]
+
+    results = scan_full(ubuntu=ubuntu_mock, packages=["linux-raspi"], series_list=[])
+
+    assert "720" not in results
+    assert "721" in results
+
+
+def test_scan_incremental_merges_stored_and_fresh_tasks_when_task_list_unreadable():
+    ubuntu_mock = MagicMock()
+    sp_mock = MagicMock()
+    ubuntu_mock.getSourcePackage.return_value = sp_mock
+    series_mock = MagicMock()
+    series_mock.getSourcePackage.return_value = None
+    ubuntu_mock.getSeries.return_value = series_mock
+
+    existing_bugs = {
+        "730": {
+            "id": 730,
+            "title": "CVE-2026-730",
+            "package": "linux-raspi",
+            "packages": ["linux-raspi"],
+            "tasks": [
+                {"target": "linux-raspi (Ubuntu)", "status": "New", "is_complete": False},
+                {"target": "linux-raspi (Ubuntu Noble)", "status": "Confirmed", "is_complete": False},
+            ],
+        }
+    }
+
+    bug = make_unreadable_bug(730)
+    # Only the distro task was modified, and it got fixed; the Noble task is still open
+    fresh_task = make_lp_task("linux-raspi (Ubuntu)", "Fix Released", True)
+    fresh_task.bug = bug
+    sp_mock.searchTasks.return_value = [fresh_task]
+
+    updated = scan_incremental(
+        ubuntu=ubuntu_mock,
+        packages=["linux-raspi"],
+        series_list=["noble"],
+        existing_bugs=existing_bugs,
+        since_utc=datetime.now(UTC),
+    )
+
+    assert "730" in updated
+    tasks = {t["target"]: t["status"] for t in updated["730"]["tasks"]}
+    assert tasks == {"linux-raspi (Ubuntu)": "Fix Released", "linux-raspi (Ubuntu Noble)": "Confirmed"}
+
+
+def test_scan_incremental_keeps_previous_state_when_extraction_fails():
+    ubuntu_mock = MagicMock()
+    sp_mock = MagicMock()
+    ubuntu_mock.getSourcePackage.return_value = sp_mock
+    ubuntu_mock.getSeries.return_value = None
+
+    existing_bugs = {
+        "740": {
+            "id": 740,
+            "title": "Existing",
+            "package": "linux-raspi",
+            "tasks": [{"target": "linux-raspi (Ubuntu)", "status": "New", "is_complete": False}],
+        }
+    }
+
+    bug = MagicMock()
+    bug.id = 740
+    type(bug).duplicate_of_link = PropertyMock(side_effect=RuntimeError("boom"))
+    modified_task = MagicMock()
+    modified_task.bug = bug
+    sp_mock.searchTasks.return_value = [modified_task]
+
+    updated = scan_incremental(
+        ubuntu=ubuntu_mock,
+        packages=["linux-raspi"],
+        series_list=[],
+        existing_bugs=existing_bugs,
+        since_utc=datetime.now(UTC),
+    )
+
+    assert updated["740"] == existing_bugs["740"]
+
+
+def test_incremental_statuses_include_deferred():
+    assert "Deferred" in ALL_LAUNCHPAD_STATUSES

@@ -72,6 +72,7 @@ ALL_LAUNCHPAD_STATUSES = [
     "Confirmed",
     "Triaged",
     "In Progress",
+    "Deferred",
     "Fix Committed",
     "Fix Released",
 ]
@@ -393,12 +394,41 @@ def detect_activity_after_incomplete(lp_bug: Any, task_records: list[TaskRecord]
     return False
 
 
-def extract_bug_record(lp_bug: Any, matched_packages: set[str] | None = None) -> BugRecord | None:
+def short_error(e: Exception) -> str:
+    """Return the first line of an exception message (HTTP errors include full response dumps)."""
+    lines = str(e).strip().splitlines()
+    return lines[0] if lines else type(e).__name__
+
+
+def build_fallback_task_records(tasks: list[Any]) -> list[TaskRecord]:
+    """Convert Launchpad tasks and/or TaskRecords into a de-duplicated list of Ubuntu TaskRecords.
+
+    Later entries override earlier ones with the same target.
+    """
+    by_target: dict[str, TaskRecord] = {}
+    for t in tasks:
+        if not is_ubuntu_task(t):
+            continue
+        record = t if isinstance(t, TaskRecord) else extract_task_record(t)
+        by_target[record.target] = record
+    return list(by_target.values())
+
+
+def extract_bug_record(
+    lp_bug: Any,
+    matched_packages: set[str] | None = None,
+    fallback_tasks: list[Any] | None = None,
+) -> BugRecord | None:
     """Extract a BugRecord from a Launchpad bug object.
 
     Returns None if the bug is closed (i.e. has zero non-closed tasks),
     if the bug has been marked as a duplicate of another bug, or if it
     has an ignored tag.
+
+    `fallback_tasks` (Launchpad tasks and/or TaskRecords, e.g. from the
+    package-level searches) are used when the bug's full task list cannot
+    be read. This happens anonymously for bugs with tasks on private
+    targets, such as the huge CVE tracker bugs with ESM tasks (HTTP 401).
     """
     dup_link = getattr(lp_bug, "duplicate_of_link", None)
     if dup_link:
@@ -411,8 +441,19 @@ def extract_bug_record(lp_bug: Any, matched_packages: set[str] | None = None) ->
         logger.debug("Bug #%s has ignored tag (%s); ignoring", lp_bug.id, ", ".join(ignored))
         return None
 
-    raw_tasks = [t for t in getattr(lp_bug, "bug_tasks", []) if is_ubuntu_task(t)]
-    task_records = [extract_task_record(t) for t in raw_tasks]
+    try:
+        raw_tasks = [t for t in getattr(lp_bug, "bug_tasks", []) if is_ubuntu_task(t)]
+        task_records = [extract_task_record(t) for t in raw_tasks]
+    except Exception as e:
+        if fallback_tasks is None:
+            raise
+        task_records = build_fallback_task_records(fallback_tasks)
+        logger.info(
+            "Bug #%s: could not read full task list (%s); using %d task(s) from package searches",
+            lp_bug.id,
+            short_error(e),
+            len(task_records),
+        )
 
     # Enforce rule: Ignore closed bugs. A closed bug cannot have any non-closed Ubuntu bug tasks.
     if is_bug_closed(task_records):
@@ -474,6 +515,7 @@ def scan_full(
     logger.info("Starting full scan across %d packages and %d series...", len(packages), len(series_list))
     bug_objects: dict[int, Any] = {}
     bug_matched_packages: dict[int, set[str]] = {}
+    bug_search_tasks: dict[int, list[Any]] = {}
 
     series_objects: list[Any] = []
     for s_name in series_list:
@@ -496,6 +538,7 @@ def scan_full(
                     b_id = int(bug.id)
                     bug_objects[b_id] = bug
                     bug_matched_packages.setdefault(b_id, set()).add(pkg_name)
+                    bug_search_tasks.setdefault(b_id, []).append(task)
         except Exception as e:
             logger.warning("Failed scanning distro tasks for %s: %s", pkg_name, e)
 
@@ -509,6 +552,7 @@ def scan_full(
                         b_id = int(bug.id)
                         bug_objects[b_id] = bug
                         bug_matched_packages.setdefault(b_id, set()).add(pkg_name)
+                        bug_search_tasks.setdefault(b_id, []).append(task)
             except Exception as e:
                 logger.debug("Failed scanning %s on series %s: %s", pkg_name, getattr(s_obj, "name", "?"), e)
 
@@ -520,7 +564,11 @@ def scan_full(
             logger.info("Processing bug records: %d/%d...", idx, len(bug_objects))
 
         matched_pkgs = bug_matched_packages.get(b_id, set())
-        record = extract_bug_record(bug_obj, matched_pkgs)
+        try:
+            record = extract_bug_record(bug_obj, matched_pkgs, fallback_tasks=bug_search_tasks.get(b_id, []))
+        except Exception as e:
+            logger.warning("Failed to extract bug #%d; skipping: %s", b_id, short_error(e))
+            continue
         if record is not None:
             results[str(b_id)] = record.to_dict()
 
@@ -557,6 +605,7 @@ def scan_incremental(
 
     modified_bug_objects: dict[int, Any] = {}
     bug_matched_packages: dict[int, set[str]] = {}
+    bug_search_tasks: dict[int, list[Any]] = {}
 
     for idx, pkg_name in enumerate(packages, 1):
         # 1. Distro-level tasks modified since last run (query all statuses to detect transitions to closed)
@@ -569,6 +618,7 @@ def scan_incremental(
                     b_id = int(bug.id)
                     modified_bug_objects[b_id] = bug
                     bug_matched_packages.setdefault(b_id, set()).add(pkg_name)
+                    bug_search_tasks.setdefault(b_id, []).append(task)
         except Exception as e:
             logger.warning("Incremental distro query failed for %s: %s", pkg_name, e)
 
@@ -583,6 +633,7 @@ def scan_incremental(
                         b_id = int(bug.id)
                         modified_bug_objects[b_id] = bug
                         bug_matched_packages.setdefault(b_id, set()).add(pkg_name)
+                        bug_search_tasks.setdefault(b_id, []).append(task)
             except Exception as e:
                 logger.debug(
                     "Incremental series query failed for %s on %s: %s",
@@ -605,8 +656,16 @@ def scan_incremental(
             prev_pkgs = updated_bugs[str(b_id)].get("packages", [])
             matched_pkgs.update(prev_pkgs)
 
-        record = extract_bug_record(bug_obj, matched_pkgs)
         b_key = str(b_id)
+
+        # Fallback tasks: previously stored tasks, overridden by freshly modified ones
+        prev_tasks = [TaskRecord.from_dict(t) for t in updated_bugs.get(b_key, {}).get("tasks", [])]
+        fallback_tasks = prev_tasks + bug_search_tasks.get(b_id, [])
+        try:
+            record = extract_bug_record(bug_obj, matched_pkgs, fallback_tasks=fallback_tasks)
+        except Exception as e:
+            logger.warning("Failed to extract bug #%d; keeping previous state: %s", b_id, short_error(e))
+            continue
 
         if record is None:
             # Bug is closed (all tasks complete) or marked as a duplicate
