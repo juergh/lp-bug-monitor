@@ -676,8 +676,8 @@
       "date_last_updated": "2025-10-27T10:16:48.210060+00:00",
       "has_activity_after_incomplete": false,
       "id": 2121890,
-      "last_activity_summary": "bug updated by juergh",
-      "last_activity_time": "2025-10-27T10:16:52.061797+00:00",
+      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Jammy) by juergh",
+      "last_activity_time": "2026-11-09T12:38:48.815787+00:00",
       "owner": "Arvin Torshizi",
       "package": "linux-raspi",
       "packages": [
@@ -705,6 +705,18 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2121890"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-09T12:38:48.815787+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2121890"
         }
       ],
       "title": "latest lts kernel on aarch64 introduces filesystem corruption on abrupt shutdowns",
@@ -753,6 +765,50 @@
       ],
       "title": "Complete network hang on Raspberry Pi 5 with kernel 6.17 under load - possibly related to CPU frequency scaling",
       "web_link": "https://bugs.launchpad.net/bugs/2133877"
+    },
+    "2144811": {
+      "date_created": "2026-03-18T18:47:36.734414+00:00",
+      "date_last_updated": "2026-12-09T05:29:45.119058+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2144811,
+      "last_activity_summary": "bug task added: linux-raspi (Ubuntu) by panderlin",
+      "last_activity_time": "2026-12-09T05:29:45.119058+00:00",
+      "owner": "Marcos Alano",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-03-18T18:47:36.734414+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux (Ubuntu)",
+          "target_display": "linux (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux/+bug/2144811"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-09T05:29:44.981435+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2144811"
+        }
+      ],
+      "title": "usb-storage quirk from kernel not being applied. Manually added quirk works",
+      "web_link": "https://bugs.launchpad.net/bugs/2144811"
     },
     "2155978": {
       "date_created": "2026-06-08T22:03:11.547910+00:00",
@@ -921,8 +977,8 @@
       "date_last_updated": "2026-08-10T20:32:37.992643+00:00",
       "has_activity_after_incomplete": false,
       "id": 2159597,
-      "last_activity_summary": "linux-raspi (Ubuntu): assignee: Juerg Haefliger (juergh) by jacobmartin",
-      "last_activity_time": "2026-08-10T20:32:37.992643+00:00",
+      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Resolute) by juergh",
+      "last_activity_time": "2026-11-09T14:32:47.376356+00:00",
       "owner": "Denis Vanyushkin",
       "package": "linux-raspi",
       "packages": [
@@ -944,6 +1000,18 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2159597"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-09T14:32:47.376356+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2159597"
         }
       ],
       "title": "44.1 kHz USB audio distorted on RPi 3B (dwc2 isoc OUT split), regression from 6.8-raspi to 7.0-raspi",
@@ -1192,11 +1260,11 @@
     },
     "2168109": {
       "date_created": "2026-09-23T13:50:47.738290+00:00",
-      "date_last_updated": "2026-11-24T21:53:28.799239+00:00",
+      "date_last_updated": "2026-12-04T12:40:22.658263+00:00",
       "has_activity_after_incomplete": false,
       "id": 2168109,
-      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-stonking-linux-v2 verification-needed-stonking-linux by ubuntu-kernel-bot",
-      "last_activity_time": "2026-11-24T21:53:28.799239+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-stonking-linux-v2 verification-done-stonking-linux by ecanepa",
+      "last_activity_time": "2026-12-04T12:40:22.658263+00:00",
       "owner": "Benjamin Drung",
       "package": "linux-raspi",
       "packages": [
@@ -1205,7 +1273,7 @@
       "tags": [
         "kernel-daily-bug",
         "kernel-spammed-stonking-linux-v2",
-        "verification-needed-stonking-linux"
+        "verification-done-stonking-linux"
       ],
       "tasks": [
         {
@@ -1345,8 +1413,8 @@
       "date_last_updated": "2026-10-28T23:09:19.596434+00:00",
       "has_activity_after_incomplete": false,
       "id": 2172394,
-      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
-      "last_activity_time": "2026-10-28T23:09:19.596434+00:00",
+      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Resolute) by juergh",
+      "last_activity_time": "2026-11-12T07:36:04.004308+00:00",
       "owner": "Bob Guilfoyle",
       "package": "linux-raspi",
       "packages": [
@@ -1367,6 +1435,18 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2172394"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-12T07:36:04.004308+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2172394"
         }
       ],
       "title": "Pi 4B Rev 1.4 hangs at xhci_hcd init / reboot-loops on Ubuntu 26.04 when BOOT_ORDER tries network first",
@@ -1377,8 +1457,8 @@
       "date_last_updated": "2026-11-02T23:09:09.439717+00:00",
       "has_activity_after_incomplete": false,
       "id": 2172746,
-      "last_activity_summary": "tags: apparmor kernel-daily-bug regression-proposed by ubuntu-kernel-bot",
-      "last_activity_time": "2026-11-02T23:09:09.439717+00:00",
+      "last_activity_summary": "bug updated by clambin",
+      "last_activity_time": "2026-11-15T16:59:11.869710+00:00",
       "owner": "Benjamin Stein",
       "package": "linux-raspi",
       "packages": [
@@ -1401,6 +1481,18 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2172746"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-12T07:25:26.174683+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2172746"
         }
       ],
       "title": "7.0.0-1023 (raspi, based on 7.0.0-43): AppArmor denies signals inside containers (forced stack //&unconfined), breaking Kubernetes nodes",
@@ -1411,8 +1503,8 @@
       "date_last_updated": "2026-11-05T23:13:24.109136+00:00",
       "has_activity_after_incomplete": false,
       "id": 2173148,
-      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
-      "last_activity_time": "2026-11-05T23:13:24.109136+00:00",
+      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Noble) by juergh",
+      "last_activity_time": "2026-11-12T07:23:08.025572+00:00",
       "owner": "Paolo Gentili",
       "package": "linux-raspi",
       "packages": [
@@ -1433,6 +1525,30 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2173148"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-12T07:23:08.025572+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2173148"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-11-12T07:23:08.025572+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2173148"
         }
       ],
       "title": "Raspberry Pi 5 RTC alarm interrupt delayed by many minutes on rtcwake",
@@ -1607,9 +1723,2181 @@
       ],
       "title": "[linux-raspi] Boot failure on Raspberry Pi after upgrade to 7.0.0-1023.23 (piboot-try fallback to 7.0.0-1020.20)",
       "web_link": "https://bugs.launchpad.net/bugs/2173959"
+    },
+    "2183645": {
+      "date_created": "2026-12-03T13:57:13.347108+00:00",
+      "date_last_updated": "2026-12-03T13:58:52.027732+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2183645,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T13:58:52.027732+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "linux-armadaxp.not-ue",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T13:57:13.347108+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2183645"
+        }
+      ],
+      "title": "CVE-2012-4542",
+      "web_link": "https://bugs.launchpad.net/bugs/2183645"
+    },
+    "2183727": {
+      "date_created": "2026-12-03T14:05:30.556527+00:00",
+      "date_last_updated": "2026-12-05T15:51:55.203075+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2183727,
+      "last_activity_summary": "tags: kernel-daily-bug linux-armadaxp.not-ue linux-lts-quantal.not-ue linux-lts-saucy.not-ue by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T15:51:55.203075+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug",
+        "linux-armadaxp.not-ue",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2183727"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:05:30.556527+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2183727"
+        }
+      ],
+      "title": "CVE-2013-7445",
+      "web_link": "https://bugs.launchpad.net/bugs/2183727"
+    },
+    "2183996": {
+      "date_created": "2026-12-03T14:25:05.802509+00:00",
+      "date_last_updated": "2026-12-04T22:08:39.388318+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2183996,
+      "last_activity_summary": "tags: kernel-daily-bug linux-armadaxp.not-ue linux-lts-quantal.not-ue linux-lts-saucy.not-ue by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T22:08:39.388318+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug",
+        "linux-armadaxp.not-ue",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2183996"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T14:25:05.802509+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "focal",
+          "status": "New",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2183996"
+        }
+      ],
+      "title": "CVE-2015-7837",
+      "web_link": "https://bugs.launchpad.net/bugs/2183996"
+    },
+    "2184483": {
+      "date_created": "2026-12-03T15:02:22.439044+00:00",
+      "date_last_updated": "2026-12-03T15:04:08.347345+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2184483,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T15:04:08.347345+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "linux-armadaxp.not-ue",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue",
+        "linux.kernel-team-break-fix-verified-agent"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2184483"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:02:22.439044+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2184483"
+        }
+      ],
+      "title": "CVE-2016-8660",
+      "web_link": "https://bugs.launchpad.net/bugs/2184483"
+    },
+    "2184584": {
+      "date_created": "2026-12-03T15:09:56.717243+00:00",
+      "date_last_updated": "2026-12-03T15:11:35.714232+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2184584,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T15:11:35.714232+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "linux-armadaxp.not-ue",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue",
+        "linux.kernel-team-break-fix-verified-agent",
+        "linux.kernel-team-severity-assessed-agent"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2184584"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:09:56.717243+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2184584"
+        }
+      ],
+      "title": "CVE-2017-0537",
+      "web_link": "https://bugs.launchpad.net/bugs/2184584"
+    },
+    "2184790": {
+      "date_created": "2026-12-03T15:24:34.810884+00:00",
+      "date_last_updated": "2026-12-03T15:26:01.598808+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2184790,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T15:26:01.598808+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue",
+        "linux.kernel-team-break-fix-verified-agent",
+        "linux.kernel-team-severity-assessed-agent"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2184790"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2184790"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2184790"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2184790"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2184790"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:24:34.810884+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2184790"
+        }
+      ],
+      "title": "CVE-2017-13165",
+      "web_link": "https://bugs.launchpad.net/bugs/2184790"
+    },
+    "2184799": {
+      "date_created": "2026-12-03T15:26:07.564467+00:00",
+      "date_last_updated": "2026-12-05T04:39:34.582269+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2184799,
+      "last_activity_summary": "tags: kernel-daily-bug linux-lts-quantal.not-ue linux-lts-saucy.not-ue by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T04:39:34.582269+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug",
+        "linux-lts-quantal.not-ue",
+        "linux-lts-saucy.not-ue"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2184799"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T15:26:07.564467+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2184799"
+        }
+      ],
+      "title": "CVE-2017-13693",
+      "web_link": "https://bugs.launchpad.net/bugs/2184799"
+    },
+    "2185678": {
+      "date_created": "2026-12-03T16:30:00.472465+00:00",
+      "date_last_updated": "2026-12-05T11:27:53.178708+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2185678,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T11:27:53.178708+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2185678"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:30:00.472465+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2185678"
+        }
+      ],
+      "title": "CVE-2018-1121",
+      "web_link": "https://bugs.launchpad.net/bugs/2185678"
+    },
+    "2185795": {
+      "date_created": "2026-12-03T16:39:22.394347+00:00",
+      "date_last_updated": "2026-12-05T03:41:34.527434+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2185795,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T03:41:34.527434+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2185795"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:39:22.394347+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2185795"
+        }
+      ],
+      "title": "CVE-2018-12928",
+      "web_link": "https://bugs.launchpad.net/bugs/2185795"
+    },
+    "2185797": {
+      "date_created": "2026-12-03T16:40:57.314883+00:00",
+      "date_last_updated": "2026-12-05T11:39:08.395158+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2185797,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T11:39:08.395158+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2185797"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:40:57.314883+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2185797"
+        }
+      ],
+      "title": "CVE-2018-12929",
+      "web_link": "https://bugs.launchpad.net/bugs/2185797"
+    },
+    "2185800": {
+      "date_created": "2026-12-03T16:43:02.572370+00:00",
+      "date_last_updated": "2026-12-05T05:01:50.764016+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2185800,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T05:01:50.764016+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2185800"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:43:02.572370+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2185800"
+        }
+      ],
+      "title": "CVE-2018-12930",
+      "web_link": "https://bugs.launchpad.net/bugs/2185800"
+    },
+    "2185801": {
+      "date_created": "2026-12-03T16:44:46.897010+00:00",
+      "date_last_updated": "2026-12-05T02:23:43.313786+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2185801,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T02:23:43.313786+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2185801"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T16:44:46.897010+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2185801"
+        }
+      ],
+      "title": "CVE-2018-12931",
+      "web_link": "https://bugs.launchpad.net/bugs/2185801"
+    },
+    "2186022": {
+      "date_created": "2026-12-03T17:12:18.437964+00:00",
+      "date_last_updated": "2026-12-04T22:38:38.165724+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2186022,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T22:38:38.165724+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2186022"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T17:12:18.437964+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2186022"
+        }
+      ],
+      "title": "CVE-2018-17977",
+      "web_link": "https://bugs.launchpad.net/bugs/2186022"
+    },
+    "2186967": {
+      "date_created": "2026-12-03T19:07:50.015304+00:00",
+      "date_last_updated": "2026-12-04T23:39:45.910629+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2186967,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T23:39:45.910629+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2186967"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:07:50.015304+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2186967"
+        }
+      ],
+      "title": "CVE-2019-14899",
+      "web_link": "https://bugs.launchpad.net/bugs/2186967"
+    },
+    "2186982": {
+      "date_created": "2026-12-03T19:11:23.006002+00:00",
+      "date_last_updated": "2026-12-05T15:41:43.275197+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2186982,
+      "last_activity_summary": "tags: kernel-daily-bug linux.kernel-team-break-fix-verified-agent linux.kernel-team-severity-assessed-agent by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-05T15:41:43.275197+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug",
+        "linux.kernel-team-break-fix-verified-agent",
+        "linux.kernel-team-severity-assessed-agent"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2186982"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:11:23.006002+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2186982"
+        }
+      ],
+      "title": "CVE-2019-15213",
+      "web_link": "https://bugs.launchpad.net/bugs/2186982"
+    },
+    "2187009": {
+      "date_created": "2026-12-03T19:17:15.619346+00:00",
+      "date_last_updated": "2026-12-04T22:11:07.370002+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2187009,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T22:11:07.370002+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2187009"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2187009"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2187009"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2187009"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2187009"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:17:15.619346+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2187009"
+        }
+      ],
+      "title": "CVE-2019-15794",
+      "web_link": "https://bugs.launchpad.net/bugs/2187009"
+    },
+    "2187194": {
+      "date_created": "2026-12-03T19:43:50.481676+00:00",
+      "date_last_updated": "2026-12-03T19:45:43.455795+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2187194,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T19:45:43.455795+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2187194"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2187194"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2187194"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2187194"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2187194"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:43:50.481676+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2187194"
+        }
+      ],
+      "title": "CVE-2019-19378",
+      "web_link": "https://bugs.launchpad.net/bugs/2187194"
+    },
+    "2187226": {
+      "date_created": "2026-12-03T19:50:22.976617+00:00",
+      "date_last_updated": "2026-12-04T22:29:37.698592+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2187226,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T22:29:37.698592+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2187226"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:50:22.976617+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2187226"
+        }
+      ],
+      "title": "CVE-2019-19814",
+      "web_link": "https://bugs.launchpad.net/bugs/2187226"
+    },
+    "2187292": {
+      "date_created": "2026-12-03T19:59:34.292176+00:00",
+      "date_last_updated": "2026-12-03T23:12:16.556013+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2187292,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-03T23:12:16.556013+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2187292"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2187292"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2187292"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2187292"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2187292"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T19:59:34.292176+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2187292"
+        }
+      ],
+      "title": "CVE-2019-20426",
+      "web_link": "https://bugs.launchpad.net/bugs/2187292"
+    },
+    "2188783": {
+      "date_created": "2026-12-03T22:35:13.029299+00:00",
+      "date_last_updated": "2026-12-04T21:31:40.213568+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2188783,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-04T21:31:40.213568+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2188783"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T22:35:13.029299+00:00",
+          "importance": "Low",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2188783"
+        }
+      ],
+      "title": "CVE-2020-35501",
+      "web_link": "https://bugs.launchpad.net/bugs/2188783"
+    },
+    "2189556": {
+      "date_created": "2026-12-03T23:44:58.826215+00:00",
+      "date_last_updated": "2026-12-03T23:46:18.840720+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2189556,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-03T23:46:18.840720+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2189556"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2189556"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2189556"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2189556"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "noble",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2189556"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-03T23:44:58.826215+00:00",
+          "importance": "Wishlist",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "New",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2189556"
+        }
+      ],
+      "title": "CVE-2021-26934",
+      "web_link": "https://bugs.launchpad.net/bugs/2189556"
+    },
+    "2190165": {
+      "date_created": "2026-12-04T00:47:10.154407+00:00",
+      "date_last_updated": "2026-12-04T00:48:41.287340+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2190165,
+      "last_activity_summary": "bug updated by bug-importer",
+      "last_activity_time": "2026-12-04T00:48:41.287340+00:00",
+      "owner": "Bug Importer",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": null,
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Tenacious)",
+          "target_display": "linux-raspi (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Stonking)",
+          "target_display": "linux-raspi (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Resolute)",
+          "target_display": "linux-raspi (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "jammy",
+          "status": "Deferred",
+          "target": "linux-raspi (Ubuntu Jammy)",
+          "target_display": "linux-raspi (Ubuntu Jammy)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/jammy/+source/linux-raspi/+bug/2190165"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-04T00:47:10.154407+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "focal",
+          "status": "Deferred",
+          "target": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "target_display": "linux-raspi in ESM Infrastructure Security (Ubuntu Focal)",
+          "web_link": "https://bugs.launchpad.net/~ubuntu-esm/+archive/ubuntu/esm-infra-security/+source/linux-raspi/focal/+bug/2190165"
+        }
+      ],
+      "title": "CVE-2021-3714",
+      "web_link": "https://bugs.launchpad.net/bugs/2190165"
     }
   },
-  "last_scan_utc": "2026-12-02T13:38:39.051961+00:00",
+  "last_scan_utc": "2026-12-09T07:39:16.249659+00:00",
   "packages": [
     "linux-raspi"
   ]
