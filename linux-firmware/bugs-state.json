@@ -2082,11 +2082,11 @@
     },
     "2162157": {
       "date_created": "2026-07-30T14:41:59.415096+00:00",
-      "date_last_updated": "2026-12-10T08:57:08.721496+00:00",
+      "date_last_updated": "2026-12-11T08:47:12.312582+00:00",
       "has_activity_after_incomplete": false,
       "id": 2162157,
       "last_activity_summary": "linux-firmware-intel-wireless (Ubuntu Stonking): status: Fix Released by janitor",
-      "last_activity_time": "2026-12-10T08:57:08.721496+00:00",
+      "last_activity_time": "2026-12-11T08:47:12.312582+00:00",
       "owner": "You-Sheng Yang",
       "package": "linux-firmware-intel-wireless",
       "packages": [
@@ -3802,11 +3802,11 @@
     },
     "2170529": {
       "date_created": "2026-10-12T06:33:54.148237+00:00",
-      "date_last_updated": "2026-12-10T11:18:04.621634+00:00",
+      "date_last_updated": "2026-12-11T07:03:36.576959+00:00",
       "has_activity_after_incomplete": false,
       "id": 2170529,
-      "last_activity_summary": "bug updated by tjaalton",
-      "last_activity_time": "2026-12-10T11:18:04.621634+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble verification-done-resolute verification-done-stonking by 0xff07",
+      "last_activity_time": "2026-12-11T07:03:36.576959+00:00",
       "owner": "Leo Lin",
       "package": "linux-firmware-amd-graphics",
       "packages": [
@@ -3816,6 +3816,7 @@
         "kernel-daily-bug",
         "linux-firmware-daily-bug",
         "verification-done-noble",
+        "verification-done-resolute",
         "verification-done-stonking"
       ],
       "tasks": [
@@ -4486,11 +4487,11 @@
     },
     "2173720": {
       "date_created": "2026-11-09T05:19:20.213746+00:00",
-      "date_last_updated": "2026-12-10T11:25:38.658338+00:00",
+      "date_last_updated": "2026-12-11T06:31:44.730343+00:00",
       "has_activity_after_incomplete": false,
       "id": 2173720,
-      "last_activity_summary": "bug updated by tjaalton",
-      "last_activity_time": "2026-12-10T11:25:38.658338+00:00",
+      "last_activity_summary": "tags: jira-pgn-20 kernel-daily-bug linux-firmware-daily-bug oem-priority pgn verification-done-resolute verification-done-stonking by hugh712",
+      "last_activity_time": "2026-12-11T06:31:44.730343+00:00",
       "owner": "HWE oem bot",
       "package": "linux-firmware-intel-wireless",
       "packages": [
@@ -4502,6 +4503,7 @@
         "linux-firmware-daily-bug",
         "oem-priority",
         "pgn",
+        "verification-done-resolute",
         "verification-done-stonking"
       ],
       "tasks": [
@@ -4887,11 +4889,11 @@
     },
     "2173968": {
       "date_created": "2026-11-11T07:15:33.847353+00:00",
-      "date_last_updated": "2026-12-10T07:43:19.766953+00:00",
+      "date_last_updated": "2026-12-10T23:01:10.607898+00:00",
       "has_activity_after_incomplete": false,
       "id": 2173968,
-      "last_activity_summary": "linux-firmware-misc (Ubuntu Tenacious): status: Fix Released by juergh",
-      "last_activity_time": "2026-12-10T07:43:19.766953+00:00",
+      "last_activity_summary": "tags: jira-stella-4446 kernel-daily-bug linux-firmware-daily-bug oem-priority stella by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-10T23:01:10.607898+00:00",
       "owner": "Chris Chiu",
       "package": "linux-firmware-misc",
       "packages": [
@@ -4900,6 +4902,7 @@
       "tags": [
         "jira-stella-4446",
         "kernel-daily-bug",
+        "linux-firmware-daily-bug",
         "oem-priority",
         "stella"
       ],
@@ -5099,11 +5102,11 @@
     },
     "2174563": {
       "date_created": "2026-11-16T06:12:39.029186+00:00",
-      "date_last_updated": "2026-12-10T09:23:51.109726+00:00",
+      "date_last_updated": "2026-12-11T08:32:35.560951+00:00",
       "has_activity_after_incomplete": false,
       "id": 2174563,
-      "last_activity_summary": "tags: jira-somerville-4786 kernel-daily-bug linux-firmware-daily-bug oem-priority somerville verification-needed-stonking by tjaalton",
-      "last_activity_time": "2026-12-10T09:23:51.109726+00:00",
+      "last_activity_summary": "tags: jira-somerville-4786 kernel-daily-bug linux-firmware-daily-bug oem-priority somerville verification-done-stonking by hugh712",
+      "last_activity_time": "2026-12-11T08:32:35.560951+00:00",
       "owner": "AceLan Kao",
       "package": "linux-firmware-mediatek",
       "packages": [
@@ -5115,7 +5118,7 @@
         "linux-firmware-daily-bug",
         "oem-priority",
         "somerville",
-        "verification-needed-stonking"
+        "verification-done-stonking"
       ],
       "tasks": [
         {
@@ -6874,11 +6877,11 @@
     },
     "2191530": {
       "date_created": "2026-12-10T06:01:29.826558+00:00",
-      "date_last_updated": "2026-12-10T06:30:11.953875+00:00",
+      "date_last_updated": "2026-12-10T23:01:02.372796+00:00",
       "has_activity_after_incomplete": false,
       "id": 2191530,
-      "last_activity_summary": "linux-firmware (Ubuntu Stonking): assignee: AceLan Kao (acelankao) by acelankao",
-      "last_activity_time": "2026-12-10T06:30:11.953875+00:00",
+      "last_activity_summary": "tags: jira-stella-4452 kernel-daily-bug linux-firmware-daily-bug oem-priority resolute stella by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-10T23:01:02.372796+00:00",
       "owner": "HWE oem bot",
       "package": "linux-firmware",
       "packages": [
@@ -6886,6 +6889,8 @@
       ],
       "tags": [
         "jira-stella-4452",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
         "oem-priority",
         "resolute",
         "stella"
@@ -6932,7 +6937,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2191530"
     }
   },
-  "last_scan_utc": "2026-12-10T19:13:00.203393+00:00",
+  "last_scan_utc": "2026-12-11T09:58:06.750417+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",

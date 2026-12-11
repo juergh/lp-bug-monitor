@@ -2,11 +2,11 @@
   "bugs": {
     "2170529": {
       "date_created": "2026-10-12T06:33:54.148237+00:00",
-      "date_last_updated": "2026-12-10T11:18:04.621634+00:00",
+      "date_last_updated": "2026-12-11T07:03:36.576959+00:00",
       "has_activity_after_incomplete": false,
       "id": 2170529,
-      "last_activity_summary": "bug updated by tjaalton",
-      "last_activity_time": "2026-12-10T11:18:04.621634+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble verification-done-resolute verification-done-stonking by 0xff07",
+      "last_activity_time": "2026-12-11T07:03:36.576959+00:00",
       "owner": "Leo Lin",
       "package": "linux-firmware-hwe-amd-graphics",
       "packages": [
@@ -16,6 +16,7 @@
         "kernel-daily-bug",
         "linux-firmware-daily-bug",
         "verification-done-noble",
+        "verification-done-resolute",
         "verification-done-stonking"
       ],
       "tasks": [
@@ -1073,7 +1074,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2170922"
     }
   },
-  "last_scan_utc": "2026-12-10T19:15:20.849109+00:00",
+  "last_scan_utc": "2026-12-11T10:02:31.081644+00:00",
   "packages": [
     "linux-firmware-hwe",
     "linux-firmware-hwe-amd-graphics",
