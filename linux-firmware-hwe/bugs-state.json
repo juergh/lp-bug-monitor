@@ -122,11 +122,11 @@
     },
     "2170922": {
       "date_created": "2026-10-15T06:47:01.248587+00:00",
-      "date_last_updated": "2026-12-10T10:51:36.319896+00:00",
+      "date_last_updated": "2026-12-11T12:43:27.387956+00:00",
       "has_activity_after_incomplete": false,
       "id": 2170922,
-      "last_activity_summary": "linux-firmware-hwe (Ubuntu Stonking): status: Fix Released by janitor",
-      "last_activity_time": "2026-12-10T10:51:36.319896+00:00",
+      "last_activity_summary": "linux-firmware-hwe-intel-misc (Ubuntu Resolute): status: Fix Committed by tjaalton",
+      "last_activity_time": "2026-12-11T12:43:27.387956+00:00",
       "owner": "Juerg Haefliger",
       "package": "linux-firmware-hwe",
       "packages": [
@@ -404,7 +404,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-amd-graphics (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-amd-graphics (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-amd-graphics/+bug/2170922"
@@ -416,7 +416,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-amd-misc (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-amd-misc (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-amd-misc/+bug/2170922"
@@ -428,7 +428,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-broadcom-wireless (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-broadcom-wireless (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-broadcom-wireless/+bug/2170922"
@@ -440,7 +440,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-intel-graphics (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-intel-graphics (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-intel-graphics/+bug/2170922"
@@ -452,7 +452,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-intel-misc (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-intel-misc (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-intel-misc/+bug/2170922"
@@ -464,7 +464,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-intel-wireless (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-intel-wireless (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-intel-wireless/+bug/2170922"
@@ -476,7 +476,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-marvell-prestera (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-marvell-prestera (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-marvell-prestera/+bug/2170922"
@@ -488,7 +488,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-marvell-wireless (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-marvell-wireless (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-marvell-wireless/+bug/2170922"
@@ -500,7 +500,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-mediatek (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-mediatek (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-mediatek/+bug/2170922"
@@ -512,7 +512,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-mellanox-spectrum (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-mellanox-spectrum (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-mellanox-spectrum/+bug/2170922"
@@ -524,7 +524,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-misc (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-misc (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-misc/+bug/2170922"
@@ -536,7 +536,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-netronome (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-netronome (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-netronome/+bug/2170922"
@@ -548,7 +548,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-nvidia-graphics (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-nvidia-graphics (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-nvidia-graphics/+bug/2170922"
@@ -560,7 +560,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-qlogic (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-qlogic (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-qlogic/+bug/2170922"
@@ -572,7 +572,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-qualcomm-graphics (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-qualcomm-graphics (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-qualcomm-graphics/+bug/2170922"
@@ -584,7 +584,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-qualcomm-misc (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-qualcomm-misc (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-qualcomm-misc/+bug/2170922"
@@ -596,7 +596,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-qualcomm-wireless (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-qualcomm-wireless (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-qualcomm-wireless/+bug/2170922"
@@ -1074,7 +1074,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2170922"
     }
   },
-  "last_scan_utc": "2026-12-11T10:02:31.081644+00:00",
+  "last_scan_utc": "2026-12-12T05:06:42.501129+00:00",
   "packages": [
     "linux-firmware-hwe",
     "linux-firmware-hwe-amd-graphics",
