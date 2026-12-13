@@ -1260,11 +1260,11 @@
     },
     "2168109": {
       "date_created": "2026-09-23T13:50:47.738290+00:00",
-      "date_last_updated": "2026-12-12T02:53:57.563269+00:00",
+      "date_last_updated": "2026-12-13T10:24:47.893006+00:00",
       "has_activity_after_incomplete": false,
       "id": 2168109,
-      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-stonking-linux-raspi-v2 kernel-spammed-stonking-linux-v2 verification-done-stonking-linux verification-needed-stonking-linux-raspi by ubuntu-kernel-bot",
-      "last_activity_time": "2026-12-12T02:53:57.563269+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-resolute-linux-hwe-7.3-v2 kernel-spammed-stonking-linux-raspi-v2 kernel-spammed-stonking-linux-v2 verification-done-stonking-linux verification-needed-resolute-linux-hwe-7.3 verification-needed-stonking-linux-raspi by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-13T10:24:47.893006+00:00",
       "owner": "Benjamin Drung",
       "package": "linux-raspi",
       "packages": [
@@ -1272,9 +1272,11 @@
       ],
       "tags": [
         "kernel-daily-bug",
+        "kernel-spammed-resolute-linux-hwe-7.3-v2",
         "kernel-spammed-stonking-linux-raspi-v2",
         "kernel-spammed-stonking-linux-v2",
         "verification-done-stonking-linux",
+        "verification-needed-resolute-linux-hwe-7.3",
         "verification-needed-stonking-linux-raspi"
       ],
       "tasks": [
@@ -3899,7 +3901,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2190165"
     }
   },
-  "last_scan_utc": "2026-12-12T23:45:15.801425+00:00",
+  "last_scan_utc": "2026-12-13T11:41:42.288118+00:00",
   "packages": [
     "linux-raspi"
   ]
