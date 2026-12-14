@@ -122,11 +122,11 @@
     },
     "2170922": {
       "date_created": "2026-10-15T06:47:01.248587+00:00",
-      "date_last_updated": "2026-12-11T12:43:27.387956+00:00",
+      "date_last_updated": "2026-12-14T08:07:37.181520+00:00",
       "has_activity_after_incomplete": false,
       "id": 2170922,
-      "last_activity_summary": "linux-firmware-hwe-intel-misc (Ubuntu Resolute): status: Fix Committed by tjaalton",
-      "last_activity_time": "2026-12-11T12:43:27.387956+00:00",
+      "last_activity_summary": "linux-firmware-hwe (Ubuntu Resolute): status: Fix Committed by tjaalton",
+      "last_activity_time": "2026-12-14T08:07:37.181520+00:00",
       "owner": "Juerg Haefliger",
       "package": "linux-firmware-hwe",
       "packages": [
@@ -392,7 +392,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "In Progress",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe/+bug/2170922"
@@ -608,7 +608,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Fix Committed",
           "target": "linux-firmware-hwe-realtek (Ubuntu Resolute)",
           "target_display": "linux-firmware-hwe-realtek (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-hwe-realtek/+bug/2170922"
@@ -1074,7 +1074,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2170922"
     }
   },
-  "last_scan_utc": "2026-12-14T03:15:00.304359+00:00",
+  "last_scan_utc": "2026-12-14T20:27:07.602977+00:00",
   "packages": [
     "linux-firmware-hwe",
     "linux-firmware-hwe-amd-graphics",

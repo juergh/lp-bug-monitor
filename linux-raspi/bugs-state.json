@@ -768,11 +768,11 @@
     },
     "2144811": {
       "date_created": "2026-03-18T18:47:36.734414+00:00",
-      "date_last_updated": "2026-12-09T11:20:35.833763+00:00",
+      "date_last_updated": "2026-12-14T16:43:54.497771+00:00",
       "has_activity_after_incomplete": false,
       "id": 2144811,
-      "last_activity_summary": "bug task added: linux-raspi (Ubuntu) by panderlin",
-      "last_activity_time": "2026-12-09T11:20:35.833763+00:00",
+      "last_activity_summary": "linux-raspi (Ubuntu Noble): assignee: Canonical Kernel Team (canonical-kernel-team) by agherzan",
+      "last_activity_time": "2026-12-14T16:43:54.497771+00:00",
       "owner": "Marcos Alano",
       "package": "linux-raspi",
       "packages": [
@@ -805,6 +805,30 @@
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2144811"
+        },
+        {
+          "assignee": "Canonical Kernel Team",
+          "date_closed": null,
+          "date_created": "2026-12-14T16:41:11.418516+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Confirmed",
+          "target": "linux (Ubuntu Noble)",
+          "target_display": "linux (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux/+bug/2144811"
+        },
+        {
+          "assignee": "Canonical Kernel Team",
+          "date_closed": null,
+          "date_created": "2026-12-14T16:41:11.418516+00:00",
+          "importance": "Medium",
+          "is_complete": false,
+          "series": "noble",
+          "status": "Confirmed",
+          "target": "linux-raspi (Ubuntu Noble)",
+          "target_display": "linux-raspi (Ubuntu Noble)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/noble/+source/linux-raspi/+bug/2144811"
         }
       ],
       "title": "usb-storage quirk from kernel not being applied. Manually added quirk works",
@@ -3901,7 +3925,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2190165"
     }
   },
-  "last_scan_utc": "2026-12-14T03:16:14.247049+00:00",
+  "last_scan_utc": "2026-12-14T20:29:14.275548+00:00",
   "packages": [
     "linux-raspi"
   ]
