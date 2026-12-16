@@ -836,11 +836,11 @@
     },
     "2155978": {
       "date_created": "2026-06-08T22:03:11.547910+00:00",
-      "date_last_updated": "2026-11-09T14:28:55.159008+00:00",
+      "date_last_updated": "2026-12-16T02:51:37.115388+00:00",
       "has_activity_after_incomplete": false,
       "id": 2155978,
-      "last_activity_summary": "bug task added: linux-raspi (Ubuntu Resolute) by juergh",
-      "last_activity_time": "2026-11-09T14:29:02.421207+00:00",
+      "last_activity_summary": "linux-raspi (Ubuntu Resolute): status: Confirmed by janitor",
+      "last_activity_time": "2026-12-16T02:51:37.115388+00:00",
       "owner": "CrowbarLabs",
       "package": "linux-raspi",
       "packages": [
@@ -858,7 +858,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": null,
-          "status": "New",
+          "status": "Confirmed",
           "target": "linux-raspi (Ubuntu)",
           "target_display": "linux-raspi (Ubuntu)",
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2155978"
@@ -870,7 +870,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "New",
+          "status": "Confirmed",
           "target": "linux-raspi (Ubuntu Resolute)",
           "target_display": "linux-raspi (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-raspi/+bug/2155978"
@@ -1284,11 +1284,11 @@
     },
     "2168109": {
       "date_created": "2026-09-23T13:50:47.738290+00:00",
-      "date_last_updated": "2026-12-13T10:24:47.893006+00:00",
+      "date_last_updated": "2026-12-16T03:53:07.164608+00:00",
       "has_activity_after_incomplete": false,
       "id": 2168109,
-      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-resolute-linux-hwe-7.3-v2 kernel-spammed-stonking-linux-raspi-v2 kernel-spammed-stonking-linux-v2 verification-done-stonking-linux verification-needed-resolute-linux-hwe-7.3 verification-needed-stonking-linux-raspi by ubuntu-kernel-bot",
-      "last_activity_time": "2026-12-13T10:24:47.893006+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-resolute-linux-azure-7.3-v2 kernel-spammed-resolute-linux-hwe-7.3-v2 kernel-spammed-stonking-linux-raspi-v2 kernel-spammed-stonking-linux-v2 verification-done-stonking-linux verification-needed-resolute-linux-azure-7.3 verification-needed-resolute-linux-hwe-7.3 verification-needed-stonking-linux-raspi by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-16T03:53:07.164608+00:00",
       "owner": "Benjamin Drung",
       "package": "linux-raspi",
       "packages": [
@@ -1296,10 +1296,12 @@
       ],
       "tags": [
         "kernel-daily-bug",
+        "kernel-spammed-resolute-linux-azure-7.3-v2",
         "kernel-spammed-resolute-linux-hwe-7.3-v2",
         "kernel-spammed-stonking-linux-raspi-v2",
         "kernel-spammed-stonking-linux-v2",
         "verification-done-stonking-linux",
+        "verification-needed-resolute-linux-azure-7.3",
         "verification-needed-resolute-linux-hwe-7.3",
         "verification-needed-stonking-linux-raspi"
       ],
@@ -3923,9 +3925,43 @@
       ],
       "title": "CVE-2021-3714",
       "web_link": "https://bugs.launchpad.net/bugs/2190165"
+    },
+    "2192775": {
+      "date_created": "2026-12-16T03:09:42.589317+00:00",
+      "date_last_updated": "2026-12-16T03:10:16.698378+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2192775,
+      "last_activity_summary": "tags: arm64 noble regression-update by louis-a-dispel",
+      "last_activity_time": "2026-12-16T03:10:16.698378+00:00",
+      "owner": "Louis Attfield",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "arm64",
+        "noble",
+        "regression-update"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-16T03:09:42.589317+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2192775"
+        }
+      ],
+      "title": "Pi 5: VL805 xHCI (1106:3483) on external PCIe fails to probe with -12 on 6.8.0-1068.72-raspi, works on 1064.68",
+      "web_link": "https://bugs.launchpad.net/bugs/2192775"
     }
   },
-  "last_scan_utc": "2026-12-15T18:20:00.750032+00:00",
+  "last_scan_utc": "2026-12-16T09:10:40.347017+00:00",
   "packages": [
     "linux-raspi"
   ]
