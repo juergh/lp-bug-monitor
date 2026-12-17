@@ -3928,11 +3928,11 @@
     },
     "2192775": {
       "date_created": "2026-12-16T03:09:42.589317+00:00",
-      "date_last_updated": "2026-12-16T03:10:16.698378+00:00",
+      "date_last_updated": "2026-12-16T23:05:38.213057+00:00",
       "has_activity_after_incomplete": false,
       "id": 2192775,
-      "last_activity_summary": "tags: arm64 noble regression-update by louis-a-dispel",
-      "last_activity_time": "2026-12-16T03:10:16.698378+00:00",
+      "last_activity_summary": "tags: arm64 kernel-daily-bug noble regression-update by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-16T23:05:38.213057+00:00",
       "owner": "Louis Attfield",
       "package": "linux-raspi",
       "packages": [
@@ -3940,6 +3940,7 @@
       ],
       "tags": [
         "arm64",
+        "kernel-daily-bug",
         "noble",
         "regression-update"
       ],
@@ -3962,17 +3963,19 @@
     },
     "2192873": {
       "date_created": "2026-12-16T16:27:54.121108+00:00",
-      "date_last_updated": "2026-12-16T16:31:23.984094+00:00",
+      "date_last_updated": "2026-12-16T23:05:39.145119+00:00",
       "has_activity_after_incomplete": false,
       "id": 2192873,
-      "last_activity_summary": "bug updated by cedricbrasey",
-      "last_activity_time": "2026-12-16T16:31:23.984094+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-16T23:05:39.145119+00:00",
       "owner": "Cedric Brasey",
       "package": "linux-raspi",
       "packages": [
         "linux-raspi"
       ],
-      "tags": [],
+      "tags": [
+        "kernel-daily-bug"
+      ],
       "tasks": [
         {
           "assignee": null,
@@ -3992,17 +3995,19 @@
     },
     "2192908": {
       "date_created": "2026-12-16T17:38:17.652903+00:00",
-      "date_last_updated": "2026-12-16T17:38:17.652903+00:00",
+      "date_last_updated": "2026-12-16T23:05:39.925724+00:00",
       "has_activity_after_incomplete": false,
       "id": 2192908,
-      "last_activity_summary": "bug updated by rob-technofreak",
-      "last_activity_time": "2026-12-16T17:38:17.652903+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-16T23:05:39.925724+00:00",
       "owner": "Rob Clark",
       "package": "linux-raspi",
       "packages": [
         "linux-raspi"
       ],
-      "tags": [],
+      "tags": [
+        "kernel-daily-bug"
+      ],
       "tasks": [
         {
           "assignee": null,
@@ -4021,7 +4026,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2192908"
     }
   },
-  "last_scan_utc": "2026-12-16T20:49:42.007429+00:00",
+  "last_scan_utc": "2026-12-17T04:41:44.324510+00:00",
   "packages": [
     "linux-raspi"
   ]
