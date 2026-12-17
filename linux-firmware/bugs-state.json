@@ -4498,6 +4498,225 @@
       "title": "Intel Wi-Fi 7 firmware error and call trace at boot on Dell systems",
       "web_link": "https://bugs.launchpad.net/bugs/2173720"
     },
+    "2173725": {
+      "date_created": "2026-11-09T07:27:53.183226+00:00",
+      "date_last_updated": "2026-12-17T04:48:23.427167+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2173725,
+      "last_activity_summary": "linux (Ubuntu Stonking): assignee: Leo Lin (0xff07) by kyyc0426",
+      "last_activity_time": "2026-12-17T04:48:23.427167+00:00",
+      "owner": "Leo Lin",
+      "package": "linux-firmware-amd-misc",
+      "packages": [
+        "linux-firmware-amd-misc"
+      ],
+      "tags": [
+        "jira-somerville-5015",
+        "jira-wtn-541",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
+        "oem-priority",
+        "originate-from-2170610",
+        "somerville",
+        "wtn"
+      ],
+      "tasks": [
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-12T12:36:18.059414+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu)",
+          "target_display": "amd64-microcode (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-15T09:54:47.977337+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux (Ubuntu)",
+          "target_display": "linux (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-12T12:36:35.525528+00:00",
+          "date_created": "2026-11-09T07:28:57.557336+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": null,
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:55.411320+00:00",
+          "date_created": "2026-11-09T07:27:53.183226+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": null,
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu)",
+          "target_display": "linux-oem-7.3 (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Resolute)",
+          "target_display": "amd64-microcode (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-15T09:54:47.977337+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux (Ubuntu Resolute)",
+          "target_display": "linux (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:19.435247+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "resolute",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Resolute)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": "Leo Lin",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "resolute",
+          "status": "New",
+          "target": "linux-oem-7.3 (Ubuntu Resolute)",
+          "target_display": "linux-oem-7.3 (Ubuntu Resolute)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Stonking)",
+          "target_display": "amd64-microcode (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": "Leo Lin",
+          "date_closed": null,
+          "date_created": "2026-12-15T09:54:47.977337+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "New",
+          "target": "linux (Ubuntu Stonking)",
+          "target_display": "linux (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:06.338803+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "stonking",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Stonking)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:37.895200+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "stonking",
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu Stonking)",
+          "target_display": "linux-oem-7.3 (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-oem-7.3/+bug/2173725"
+        },
+        {
+          "assignee": "AceLan Kao",
+          "date_closed": null,
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "In Progress",
+          "target": "amd64-microcode (Ubuntu Tenacious)",
+          "target_display": "amd64-microcode (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/amd64-microcode/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-15T09:54:47.977337+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "New",
+          "target": "linux (Ubuntu Tenacious)",
+          "target_display": "linux (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-12T12:36:35.525528+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "tenacious",
+          "status": "Invalid",
+          "target": "linux-firmware-amd-misc (Ubuntu Tenacious)",
+          "target_display": "linux-firmware-amd-misc (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-firmware-amd-misc/+bug/2173725"
+        },
+        {
+          "assignee": null,
+          "date_closed": "2026-11-17T05:51:55.411320+00:00",
+          "date_created": "2026-11-17T05:50:49.006251+00:00",
+          "importance": "Undecided",
+          "is_complete": true,
+          "series": "tenacious",
+          "status": "Invalid",
+          "target": "linux-oem-7.3 (Ubuntu Tenacious)",
+          "target_display": "linux-oem-7.3 (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-oem-7.3/+bug/2173725"
+        }
+      ],
+      "title": "[SRU] Update Zen6 PMF support for firmware changes",
+      "web_link": "https://bugs.launchpad.net/bugs/2173725"
+    },
     "2173838": {
       "date_created": "2026-11-10T06:53:22.109455+00:00",
       "date_last_updated": "2026-12-09T10:13:41.621246+00:00",
@@ -6958,9 +7177,65 @@
       ],
       "title": "[SRU] rtl_bt: update RTL8852BU firmware to fix Bluetooth (0bda:b853)",
       "web_link": "https://bugs.launchpad.net/bugs/2192369"
+    },
+    "2193093": {
+      "date_created": "2026-12-17T06:37:46.852807+00:00",
+      "date_last_updated": "2026-12-17T07:16:50.414183+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2193093,
+      "last_activity_summary": "description: [SRU Justification]\n\n[Impact]\n\nNew upstreamed DELL ISH firmware for Intel Nova Lake H platform.\n\n[Fix]\n\nUpstream commit b52cd04ab (\"Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.\").\n\n[Test Plan]\n\nCheck from dmesg if ISH fw is loaded:\n```\n$ sudo dmesg | grep -i ish\nkernel: intel_ish_ipc 0000:00:12.0: ISH loader: load firmware: intel/ish/ish_nvlh_39ceeaf8.bin\n```\n\n[Where problems could occur]\n\nOpaque firmware blob from device vendor/maker.\n\n[Other Info]\n\nWhile NVL is supposed to be supported by v7.3 kernels, nominate for T, S. linux-oem-7.3/resolute should use linux-firmware-hwe then.\n\n========== original bug report ==========\n\n* upstream commit b52cd04ab (\"Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.\"). Not tagged in upstream repo yet. Beyond tag 20261124.\n\nDELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kernel driver fix has been ready in v7.0-rc3 commit 22f8bcec5aeb0 (\"HID: intel-ish-hid: ipc: Add Nova Lake-H/S PCI device IDs\"). by vicamo",
+      "last_activity_time": "2026-12-17T07:16:50.414183+00:00",
+      "owner": "You-Sheng Yang",
+      "package": "linux-firmware-intel-misc",
+      "packages": [
+        "linux-firmware-intel-misc"
+      ],
+      "tags": [
+        "jira-somerville-6198"
+      ],
+      "tasks": [
+        {
+          "assignee": "You-Sheng Yang",
+          "date_closed": null,
+          "date_created": "2026-12-17T06:38:34.680531+00:00",
+          "importance": "High",
+          "is_complete": false,
+          "series": null,
+          "status": "In Progress",
+          "target": "linux-firmware-intel-misc (Ubuntu)",
+          "target_display": "linux-firmware-intel-misc (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-intel-misc/+bug/2193093"
+        },
+        {
+          "assignee": "You-Sheng Yang",
+          "date_closed": null,
+          "date_created": "2026-12-17T06:39:04.082966+00:00",
+          "importance": "High",
+          "is_complete": false,
+          "series": "stonking",
+          "status": "In Progress",
+          "target": "linux-firmware-intel-misc (Ubuntu Stonking)",
+          "target_display": "linux-firmware-intel-misc (Ubuntu Stonking)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-firmware-intel-misc/+bug/2193093"
+        },
+        {
+          "assignee": "You-Sheng Yang",
+          "date_closed": null,
+          "date_created": "2026-12-17T06:39:04.082966+00:00",
+          "importance": "High",
+          "is_complete": false,
+          "series": "tenacious",
+          "status": "In Progress",
+          "target": "linux-firmware-intel-misc (Ubuntu Tenacious)",
+          "target_display": "linux-firmware-intel-misc (Ubuntu Tenacious)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/linux-firmware-intel-misc/+bug/2193093"
+        }
+      ],
+      "title": "Update Intel ISH firmware on Nova Lake H platforms for DELL devices",
+      "web_link": "https://bugs.launchpad.net/bugs/2193093"
     }
   },
-  "last_scan_utc": "2026-12-17T04:37:16.191213+00:00",
+  "last_scan_utc": "2026-12-17T14:51:18.377614+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
