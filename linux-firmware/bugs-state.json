@@ -6961,18 +6961,20 @@
     },
     "2193093": {
       "date_created": "2026-12-17T06:37:46.852807+00:00",
-      "date_last_updated": "2026-12-17T07:16:50.414183+00:00",
+      "date_last_updated": "2026-12-17T23:01:12.710464+00:00",
       "has_activity_after_incomplete": false,
       "id": 2193093,
-      "last_activity_summary": "description: [SRU Justification]\n\n[Impact]\n\nNew upstreamed DELL ISH firmware for Intel Nova Lake H platform.\n\n[Fix]\n\nUpstream commit b52cd04ab (\"Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.\").\n\n[Test Plan]\n\nCheck from dmesg if ISH fw is loaded:\n```\n$ sudo dmesg | grep -i ish\nkernel: intel_ish_ipc 0000:00:12.0: ISH loader: load firmware: intel/ish/ish_nvlh_39ceeaf8.bin\n```\n\n[Where problems could occur]\n\nOpaque firmware blob from device vendor/maker.\n\n[Other Info]\n\nWhile NVL is supposed to be supported by v7.3 kernels, nominate for T, S. linux-oem-7.3/resolute should use linux-firmware-hwe then.\n\n========== original bug report ==========\n\n* upstream commit b52cd04ab (\"Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.\"). Not tagged in upstream repo yet. Beyond tag 20261124.\n\nDELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kernel driver fix has been ready in v7.0-rc3 commit 22f8bcec5aeb0 (\"HID: intel-ish-hid: ipc: Add Nova Lake-H/S PCI device IDs\"). by vicamo",
-      "last_activity_time": "2026-12-17T07:16:50.414183+00:00",
+      "last_activity_summary": "tags: jira-somerville-6198 kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-17T23:01:12.710464+00:00",
       "owner": "You-Sheng Yang",
       "package": "linux-firmware-intel-misc",
       "packages": [
         "linux-firmware-intel-misc"
       ],
       "tags": [
-        "jira-somerville-6198"
+        "jira-somerville-6198",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug"
       ],
       "tasks": [
         {
@@ -7016,7 +7018,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2193093"
     }
   },
-  "last_scan_utc": "2026-12-17T20:16:39.176625+00:00",
+  "last_scan_utc": "2026-12-18T03:53:14.909858+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",

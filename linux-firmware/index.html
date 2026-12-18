@@ -276,7 +276,7 @@
 
 <div class="header">
   <h1>Ubuntu Bug Status — linux-firmware</h1>
-  <p>Generated on 2026-12-17 20:16:39 UTC via <a href="https://github.com/juergh/lp-bug-monitor/actions/workflows/sync.yaml" target="_blank" rel="noopener">GitHub Action</a>.</p>
+  <p>Generated on 2026-12-18 03:53:14 UTC via <a href="https://github.com/juergh/lp-bug-monitor/actions/workflows/sync.yaml" target="_blank" rel="noopener">GitHub Action</a>.</p>
 </div>
 
 <div class="stats-bar">
@@ -343,9 +343,9 @@
             data-packages="[&quot;linux-firmware-intel-misc&quot;]"
             data-series="[&quot;stonking&quot;, &quot;tenacious&quot;]"
             data-flame="3" data-info-added="false"
-            data-statuses="[&quot;in progress&quot;]" data-created="2026-12-17T06:37:46.852807+00:00" data-lastact="2026-12-17T07:16:50.414183+00:00">
+            data-statuses="[&quot;in progress&quot;]" data-created="2026-12-17T06:37:46.852807+00:00" data-lastact="2026-12-17T23:01:12.710464+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2193093">▶</span></td>
-            <td class="col-flame" title="Hot (High importance · Active 0.5d ago)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
+            <td class="col-flame" title="Hot (High importance · Active 0.2d ago)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2193093" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2193093</a>
             </td>
@@ -358,37 +358,7 @@
                 </div>
             </td>
             <td class="col-created font-mono">2026-12-17 06:37</td>
-            <td class="col-activity font-mono" title="description: [SRU Justification]
-
-[Impact]
-
-New upstreamed DELL ISH firmware for Intel Nova Lake H platform.
-
-[Fix]
-
-Upstream commit b52cd04ab (&quot;Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.&quot;).
-
-[Test Plan]
-
-Check from dmesg if ISH fw is loaded:
-```
-$ sudo dmesg | grep -i ish
-kernel: intel_ish_ipc 0000:00:12.0: ISH loader: load firmware: intel/ish/ish_nvlh_39ceeaf8.bin
-```
-
-[Where problems could occur]
-
-Opaque firmware blob from device vendor/maker.
-
-[Other Info]
-
-While NVL is supposed to be supported by v7.3 kernels, nominate for T, S. linux-oem-7.3/resolute should use linux-firmware-hwe then.
-
-========== original bug report ==========
-
-* upstream commit b52cd04ab (&quot;Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.&quot;). Not tagged in upstream repo yet. Beyond tag 20261124.
-
-DELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kernel driver fix has been ready in v7.0-rc3 commit 22f8bcec5aeb0 (&quot;HID: intel-ish-hid: ipc: Add Nova Lake-H/S PCI device IDs&quot;). by vicamo">2026-12-17 07:16</td>
+            <td class="col-activity font-mono" title="tags: jira-somerville-6198 kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot">2026-12-17 23:01</td>
         </tr>
         <tr class="details-row" id="details-2193093" style="display: none;">
             <td colspan="8">
@@ -420,41 +390,11 @@ DELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kerne
                             </div>
                             <div class="meta-item">
                                 <strong>Last Updated:</strong>
-                                <span class="font-mono">2026-12-17 07:16</span>
+                                <span class="font-mono">2026-12-17 23:01</span>
                             </div>
-                            <div class="meta-item"><strong>Last Activity:</strong> <span>description: [SRU Justification]
-
-[Impact]
-
-New upstreamed DELL ISH firmware for Intel Nova Lake H platform.
-
-[Fix]
-
-Upstream commit b52cd04ab (&quot;Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.&quot;).
-
-[Test Plan]
-
-Check from dmesg if ISH fw is loaded:
-```
-$ sudo dmesg | grep -i ish
-kernel: intel_ish_ipc 0000:00:12.0: ISH loader: load firmware: intel/ish/ish_nvlh_39ceeaf8.bin
-```
-
-[Where problems could occur]
-
-Opaque firmware blob from device vendor/maker.
-
-[Other Info]
-
-While NVL is supposed to be supported by v7.3 kernels, nominate for T, S. linux-oem-7.3/resolute should use linux-firmware-hwe then.
-
-========== original bug report ==========
-
-* upstream commit b52cd04ab (&quot;Linux-firmware: Add Dell ISH firmware 582.7827.1 for Intel Nova Lake-H systems.&quot;). Not tagged in upstream repo yet. Beyond tag 20261124.
-
-DELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kernel driver fix has been ready in v7.0-rc3 commit 22f8bcec5aeb0 (&quot;HID: intel-ish-hid: ipc: Add Nova Lake-H/S PCI device IDs&quot;). by vicamo</span></div>
+                            <div class="meta-item"><strong>Last Activity:</strong> <span>tags: jira-somerville-6198 kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (High importance · Active 0.5d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (High importance · Active 0.2d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>stonking, tenacious</span></div>
@@ -462,7 +402,7 @@ DELL ISH firmware 582.7822.0 has been added previously in bug 2172895. The kerne
                                 <span class="text-sm">linux-firmware-intel-misc (Ubuntu), linux-firmware-intel-misc (Ubuntu Stonking), linux-firmware-intel-misc (Ubuntu Tenacious)</span>
                             </div>
                             <div class="meta-item"><strong>Tags:</strong>
-                                <div class="tags-wrap"><span class="tag-pill">jira-somerville-6198</span></div>
+                                <div class="tags-wrap"><span class="tag-pill">jira-somerville-6198</span><span class="tag-pill">kernel-daily-bug</span><span class="tag-pill">linux-firmware-daily-bug</span></div>
                             </div>
                         </div>
                     </div>
@@ -743,7 +683,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-12-14T03:14:25.442885+00:00" data-lastact="2026-12-14T23:01:00.952419+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2192369">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 2.9d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (Medium importance · Active 3.2d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2192369" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2192369</a>
             </td>
@@ -792,7 +732,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: jira-sutton-5481 kernel-daily-bug linux-firmware-daily-bug oem-priority sutton by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 2.9d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 3.2d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking</span></div>
@@ -816,7 +756,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="3" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-07-30T14:41:59.415096+00:00" data-lastact="2026-12-14T09:53:25.036194+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2162157">▶</span></td>
-            <td class="col-flame" title="Hot (High importance · Active 3.4d ago)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
+            <td class="col-flame" title="Hot (High importance · Active 3.7d ago)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2162157" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2162157</a>
             </td>
@@ -865,7 +805,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu Stonking): status: Fix Released by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (High importance · Active 3.4d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (High importance · Active 3.7d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -889,7 +829,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;new&quot;, &quot;triaged&quot;]" data-created="2026-12-08T04:33:56.547720+00:00" data-lastact="2026-12-11T12:33:18.921686+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2191188">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 6.3d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (Medium importance · Active 6.6d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2191188" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2191188</a>
             </td>
@@ -938,7 +878,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu Resolute): assignee: Canonical Kernel Team (canonical-kernel-team) by agherzan</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 6.3d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 6.6d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1178,10 +1118,10 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-bugid="2173968" data-package="linux-firmware-misc"
             data-packages="[&quot;linux-firmware-misc&quot;]"
             data-series="[&quot;resolute&quot;]"
-            data-flame="2" data-info-added="false"
+            data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-11-11T07:15:33.847353+00:00" data-lastact="2026-12-10T23:01:10.607898+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2173968">▶</span></td>
-            <td class="col-flame" title="Warm (Active within 7d · Undecided importance)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 7.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2173968" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2173968</a>
             </td>
@@ -1230,7 +1170,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: jira-stella-4446 kernel-daily-bug linux-firmware-daily-bug oem-priority stella by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Active within 7d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1251,10 +1191,10 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-bugid="2191530" data-package="linux-firmware"
             data-packages="[&quot;linux-firmware&quot;]"
             data-series="[&quot;resolute&quot;, &quot;stonking&quot;]"
-            data-flame="2" data-info-added="false"
+            data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;, &quot;new&quot;]" data-created="2026-12-10T06:01:29.826558+00:00" data-lastact="2026-12-10T23:01:02.372796+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2191530">▶</span></td>
-            <td class="col-flame" title="Warm (Active within 7d · Undecided importance)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 7.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2191530" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2191530</a>
             </td>
@@ -1303,7 +1243,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: jira-stella-4452 kernel-daily-bug linux-firmware-daily-bug oem-priority resolute stella by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Active within 7d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking</span></div>
@@ -1327,7 +1267,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-10-01T07:39:16.453495+00:00" data-lastact="2026-12-10T17:27:10.703117+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2169111">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 7.1d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 7.4d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2169111" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2169111</a>
             </td>
@@ -1376,7 +1316,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by tjaalton</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.1d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.4d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1400,7 +1340,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-09-08T05:58:44.096220+00:00" data-lastact="2026-12-10T11:25:27.799660+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2166733">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 7.4d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 7.7d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2166733" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2166733</a>
             </td>
@@ -1449,7 +1389,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by tjaalton</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.4d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.7d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1473,7 +1413,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-07-07T02:24:01.855733+00:00" data-lastact="2026-12-10T11:25:18.701670+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2159856">▶</span></td>
-            <td class="col-flame" title="Warm (High importance · Active 7.4d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (High importance · Active 7.7d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2159856" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2159856</a>
             </td>
@@ -1522,7 +1462,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by tjaalton</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.4d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.7d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1546,7 +1486,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-11-04T02:20:06.152073+00:00" data-lastact="2026-12-10T10:47:55.424889+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2172895">▶</span></td>
-            <td class="col-flame" title="Warm (High importance · Active 7.4d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (High importance · Active 7.7d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2172895" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2172895</a>
             </td>
@@ -1595,7 +1535,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by tjaalton</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.4d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.7d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1692,7 +1632,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-09-18T08:55:15.281959+00:00" data-lastact="2026-12-10T08:50:06.431186+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2167683">▶</span></td>
-            <td class="col-flame" title="Warm (High importance · Active 7.5d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (High importance · Active 7.8d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2167683" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2167683</a>
             </td>
@@ -1741,7 +1681,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-graphics (Ubuntu Stonking): status: Fix Released by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.5d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 7.8d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -1765,7 +1705,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-12-04T00:23:00.252023+00:00" data-lastact="2026-12-09T23:25:51.770101+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2189963">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 7.9d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 8.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2189963" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2189963</a>
             </td>
@@ -1814,7 +1754,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>summary: [SRU][S/R/N] mt7925: Fix Tenda AX3000 AP auth failure and enable Brazil 6GHz support by mitchellaugustin</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.9d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 8.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble, resolute, stonking, tenacious</span></div>
@@ -1838,7 +1778,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;, &quot;in progress&quot;, &quot;new&quot;]" data-created="2026-11-10T06:53:22.109455+00:00" data-lastact="2026-12-09T10:13:41.621246+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2173838">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 8.4d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 8.7d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2173838" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2173838</a>
             </td>
@@ -1887,7 +1827,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug task added: linux-firmware-amd-misc (Ubuntu) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 8.4d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 8.7d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking, tenacious</span></div>
@@ -1911,7 +1851,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;triaged&quot;]" data-created="2026-10-31T00:53:41.380418+00:00" data-lastact="2026-12-09T07:28:46.722362+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2172647">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 8.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 8.9d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2172647" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2172647</a>
             </td>
@@ -1960,7 +1900,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu): status: Triaged by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 8.5d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 8.9d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -1984,7 +1924,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-12-02T08:20:32.370671+00:00" data-lastact="2026-12-08T10:01:24.545852+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2179443">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 9.4d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 9.7d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2179443" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2179443</a>
             </td>
@@ -2033,7 +1973,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware (Ubuntu): status: Fix Released by fourdollars</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 9.4d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 9.7d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble, resolute</span></div>
@@ -2057,7 +1997,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;new&quot;, &quot;triaged&quot;]" data-created="2026-12-03T15:13:40.608712+00:00" data-lastact="2026-12-08T09:37:33.493316+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2184617">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 9.4d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (Medium importance · Active 9.8d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2184617" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2184617</a>
             </td>
@@ -2106,7 +2046,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware (Ubuntu Stonking): assignee: Canonical Kernel Team (canonical-kernel-team) by agherzan</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 9.4d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 9.8d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>stonking</span></div>
@@ -2130,7 +2070,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-09-18T03:39:43.511854+00:00" data-lastact="2026-12-07T15:25:51.007728+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2167668">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 10.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 10.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2167668" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2167668</a>
             </td>
@@ -2179,7 +2119,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-amd-graphics (Ubuntu): status: Fix Released by tjaalton</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 10.2d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 10.5d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking</span></div>
@@ -2203,7 +2143,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;new&quot;, &quot;triaged&quot;]" data-created="2026-12-02T19:00:57.734388+00:00" data-lastact="2026-12-07T14:17:51.484253+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2180148">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 10.2d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (Medium importance · Active 10.6d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2180148" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2180148</a>
             </td>
@@ -2252,7 +2192,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-graphics (Ubuntu Noble): assignee: Canonical Kernel Team (canonical-kernel-team) by agherzan</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 10.2d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 10.6d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -2276,7 +2216,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-09-04T16:47:13.283412+00:00" data-lastact="2026-12-07T07:54:47.986090+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2166519">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 10.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 10.8d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2166519" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2166519</a>
             </td>
@@ -2325,7 +2265,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 10.5d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 10.8d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -2349,7 +2289,7 @@ update, rather than independent fixes that can safely be applied to NVL alone. b
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2026-08-14T17:30:24.440732+00:00" data-lastact="2026-12-05T00:03:29.514391+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2163514">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 12.8d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 13.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2163514" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2163514</a>
             </td>
@@ -2710,7 +2650,7 @@ dmi.product.sku: LENOVO_MT_21JV_BU_Think_FM_ThinkPad Z13 Gen 2
 dmi.product.version: ThinkPad Z13 Gen 2
 dmi.sys.vendor: LENOVO by dav-pineau</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 12.8d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 13.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -2731,10 +2671,10 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
             data-bugid="2187833" data-package="linux-firmware"
             data-packages="[&quot;linux-firmware&quot;]"
             data-series="[&quot;bionic&quot;, &quot;focal&quot;, &quot;jammy&quot;, &quot;noble&quot;, &quot;resolute&quot;, &quot;stonking&quot;, &quot;tenacious&quot;, &quot;trusty&quot;, &quot;xenial&quot;]"
-            data-flame="2" data-info-added="false"
+            data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;, &quot;new&quot;]" data-created="2026-12-03T21:03:08.517598+00:00" data-lastact="2026-12-03T21:03:15.842940+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187833">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 14.0d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Moderate (Medium importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187833" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187833</a>
             </td>
@@ -2783,7 +2723,7 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 14.0d ago))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Medium importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>bionic, focal, jammy, noble, resolute, stonking, tenacious, trusty, xenial</span></div>
@@ -2804,10 +2744,10 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
             data-bugid="2187832" data-package="linux-firmware"
             data-packages="[&quot;linux-firmware&quot;]"
             data-series="[&quot;bionic&quot;, &quot;focal&quot;, &quot;jammy&quot;, &quot;noble&quot;, &quot;resolute&quot;, &quot;stonking&quot;, &quot;tenacious&quot;, &quot;trusty&quot;, &quot;xenial&quot;]"
-            data-flame="2" data-info-added="false"
+            data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;, &quot;new&quot;]" data-created="2026-12-03T21:03:02.248075+00:00" data-lastact="2026-12-03T21:03:08.117371+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187832">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 14.0d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Moderate (Medium importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187832" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187832</a>
             </td>
@@ -2856,7 +2796,7 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 14.0d ago))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Medium importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>bionic, focal, jammy, noble, resolute, stonking, tenacious, trusty, xenial</span></div>
@@ -2877,10 +2817,10 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
             data-bugid="2187831" data-package="linux-firmware"
             data-packages="[&quot;linux-firmware&quot;]"
             data-series="[&quot;bionic&quot;, &quot;focal&quot;, &quot;jammy&quot;, &quot;noble&quot;, &quot;resolute&quot;, &quot;stonking&quot;, &quot;tenacious&quot;, &quot;trusty&quot;, &quot;xenial&quot;]"
-            data-flame="2" data-info-added="false"
+            data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;, &quot;new&quot;]" data-created="2026-12-03T21:02:57.806120+00:00" data-lastact="2026-12-03T21:03:01.842165+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187831">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 14.0d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Moderate (Medium importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187831" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187831</a>
             </td>
@@ -2929,7 +2869,7 @@ dmi.sys.vendor: LENOVO by dav-pineau</span></div>
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 14.0d ago))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Medium importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>bionic, focal, jammy, noble, resolute, stonking, tenacious, trusty, xenial</span></div>
@@ -3110,7 +3050,7 @@ firmware:
             data-flame="2" data-info-added="true"
             data-statuses="[&quot;in progress&quot;, &quot;incomplete&quot;]" data-created="2026-11-23T07:36:07.731650+00:00" data-lastact="2026-12-03T03:45:42.149232+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2175562">▶</span></td>
-            <td class="col-flame" title="Warm (High importance · Active 14.7d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (High importance · Active 15.0d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2175562" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2175562</a>
             </td>
@@ -3159,7 +3099,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 14.7d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 15.0d ago))</span>
                             </div>
                             <div class="meta-item"><strong class="text-orange">Review:</strong> <span>Activity occurred after task set to Incomplete</span></div>
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, tenacious</span></div>
@@ -3256,7 +3196,7 @@ firmware:
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-11-30T05:34:05.796293+00:00" data-lastact="2026-11-30T23:02:16.465140+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2178400">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 16.9d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 17.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2178400" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2178400</a>
             </td>
@@ -3305,7 +3245,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: jira-somerville-4794 kernel-daily-bug linux-firmware-daily-bug oem-priority resolute somerville by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 16.9d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 17.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking</span></div>
@@ -3329,7 +3269,7 @@ firmware:
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;fix committed&quot;]" data-created="2026-10-09T20:06:45.167926+00:00" data-lastact="2026-11-26T07:40:18.598404+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2170403">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 21.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 21.8d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2170403" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2170403</a>
             </td>
@@ -3378,7 +3318,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux-firmware-daily-bug verification-done-noble by 0xff07</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 21.5d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 21.8d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -3402,7 +3342,7 @@ firmware:
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-09-07T04:49:33.409577+00:00" data-lastact="2026-11-25T05:31:29.357146+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2166635">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 22.6d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 22.9d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2166635" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2166635</a>
             </td>
@@ -3451,7 +3391,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>affects: linux-firmware-intel-wireless (Ubuntu) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 22.6d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 22.9d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -3475,7 +3415,7 @@ firmware:
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2026-09-18T03:09:50.633935+00:00" data-lastact="2026-11-20T05:07:37.204557+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2167666">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 27.6d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 27.9d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2167666" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2167666</a>
             </td>
@@ -3524,7 +3464,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu): status: Confirmed by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 27.6d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 27.9d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -3548,7 +3488,7 @@ firmware:
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2024-11-17T01:25:29.409572+00:00" data-lastact="2026-11-18T19:56:06.933671+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2088354">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 29.0d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 29.3d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2088354" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2088354</a>
             </td>
@@ -3597,7 +3537,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>affects: linux-firmware-intel-wireless (Ubuntu) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 29.0d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 29.3d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -3621,7 +3561,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;, &quot;triaged&quot;]" data-created="2026-11-05T23:42:20.190955+00:00" data-lastact="2026-11-17T09:31:44.671862+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2173379">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 30d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 31d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2173379" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2173379</a>
             </td>
@@ -3670,7 +3610,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu Noble): assignee: Juerg Haefliger (juergh) by anthonywong</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 30d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 31d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -4351,7 +4291,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-10-11T12:51:16.717267+00:00" data-lastact="2026-10-26T08:22:19.499555+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2170487">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 52d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 53d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2170487" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2170487</a>
             </td>
@@ -4400,7 +4340,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: amd64 apport-bug kernel-daily-bug linux-firmware-daily-bug noble by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 52d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 53d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -4570,7 +4510,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-03-30T13:06:53.224745+00:00" data-lastact="2026-10-19T08:29:46.154717+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2146784">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 59d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 60d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2146784" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2146784</a>
             </td>
@@ -4619,7 +4559,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>affects: linux-firmware-amd-graphics (Ubuntu) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 59d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 60d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -5008,7 +4948,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;, &quot;new&quot;]" data-created="2025-10-17T14:55:28.731670+00:00" data-lastact="2026-10-16T12:06:38.968092+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2128724">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 62d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 63d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2128724" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2128724</a>
             </td>
@@ -5057,7 +4997,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-intel-wireless (Ubuntu): status: New by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 62d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 63d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -6103,7 +6043,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-04-03T09:23:08.963331+00:00" data-lastact="2026-10-15T08:27:34.556853+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2147186">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 63d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 64d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2147186" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2147186</a>
             </td>
@@ -6152,7 +6092,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware (Ubuntu Noble): status: Invalid by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 63d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 64d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>jammy</span></div>
@@ -6322,7 +6262,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-09-18T14:15:50.626046+00:00" data-lastact="2026-09-29T14:40:16.534799+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2167722">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 79d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 80d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2167722" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2167722</a>
             </td>
@@ -6371,7 +6311,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-mediatek (Ubuntu): assignee: Ioanna Alifieraki (joalif) by joalif</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 79d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 80d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -6541,7 +6481,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-04-17T13:57:56.156313+00:00" data-lastact="2026-09-03T14:36:34.857503+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2148674">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 105d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 106d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2148674" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2148674</a>
             </td>
@@ -6590,7 +6530,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux-firmware-daily-bug by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 105d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 106d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -6614,7 +6554,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-08-19T12:58:32.319177+00:00" data-lastact="2026-08-28T12:43:30.022471+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2164527">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 111d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 112d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2164527" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2164527</a>
             </td>
@@ -6663,7 +6603,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug task added: linux-firmware-qualcomm-wireless (Ubuntu Resolute) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 111d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 112d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -6760,7 +6700,7 @@ firmware:
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;in progress&quot;]" data-created="2026-03-27T09:09:22.983235+00:00" data-lastact="2026-04-03T13:36:06.086024+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2146528">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 258d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 259d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2146528" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2146528</a>
             </td>
@@ -6809,7 +6749,7 @@ firmware:
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-firmware-qualcomm-graphics (Ubuntu Resolute): milestone: ubuntu-26.04 by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 258d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 259d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
