@@ -7016,9 +7016,39 @@
       ],
       "title": "Update Intel ISH firmware on Nova Lake H platforms for DELL devices",
       "web_link": "https://bugs.launchpad.net/bugs/2193093"
+    },
+    "2193507": {
+      "date_created": "2026-12-19T21:30:08.714499+00:00",
+      "date_last_updated": "2026-12-19T21:38:47.486720+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2193507,
+      "last_activity_summary": "attachment added: System information (read-only) https://bugs.launchpad.net/bugs/2193507/+attachment/6029699/+files/vivo-systeminfo.txt by gu4711987",
+      "last_activity_time": "2026-12-19T21:38:47.486720+00:00",
+      "owner": "Marcus Ullrich",
+      "package": "linux-firmware",
+      "packages": [
+        "linux-firmware"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-19T21:30:08.714499+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-firmware (Ubuntu)",
+          "target_display": "linux-firmware (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware/+bug/2193507"
+        }
+      ],
+      "title": "Missing vendor/product specific ISH firmware for ASUS Vivobook 16 Flip TP3607SA (Lunar Lake)",
+      "web_link": "https://bugs.launchpad.net/bugs/2193507"
     }
   },
-  "last_scan_utc": "2026-12-19T16:29:57.010268+00:00",
+  "last_scan_utc": "2026-12-19T22:45:21.071085+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
