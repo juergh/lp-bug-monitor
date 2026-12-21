@@ -4024,9 +4024,45 @@
       ],
       "title": "Ethernet port doesn't come up on rev7 rpi5 (24.04.5)",
       "web_link": "https://bugs.launchpad.net/bugs/2192908"
+    },
+    "2193643": {
+      "date_created": "2026-12-21T12:19:47.463040+00:00",
+      "date_last_updated": "2026-12-21T12:19:47.463040+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2193643,
+      "last_activity_summary": "bug updated by descombt",
+      "last_activity_time": "2026-12-21T12:19:47.463040+00:00",
+      "owner": "Thierry Descombes",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "apport-bug",
+        "arm64",
+        "arm64-image",
+        "raspi-image",
+        "resolute"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-21T12:19:47.463040+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2193643"
+        }
+      ],
+      "title": "Raspberry Pi 5 Rev 1.2 with MaxLinear MXL86110 Ethernet PHY fails to initialize because macb ignores phy-reset-post-delay",
+      "web_link": "https://bugs.launchpad.net/bugs/2193643"
     }
   },
-  "last_scan_utc": "2026-12-21T11:33:23.863155+00:00",
+  "last_scan_utc": "2026-12-21T20:50:44.202435+00:00",
   "packages": [
     "linux-raspi"
   ]
