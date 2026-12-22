@@ -4500,11 +4500,11 @@
     },
     "2173838": {
       "date_created": "2026-11-10T06:53:22.109455+00:00",
-      "date_last_updated": "2026-12-09T10:13:41.621246+00:00",
+      "date_last_updated": "2026-12-21T21:24:48.775923+00:00",
       "has_activity_after_incomplete": false,
       "id": 2173838,
-      "last_activity_summary": "bug task added: linux-firmware-amd-misc (Ubuntu) by juergh",
-      "last_activity_time": "2026-12-09T10:13:41.621246+00:00",
+      "last_activity_summary": "linux (Ubuntu Tenacious): assignee: Chris Chiu (mschiu77) by anthonywong",
+      "last_activity_time": "2026-12-21T21:24:48.775923+00:00",
       "owner": "Chris Chiu",
       "package": "linux-firmware-amd-misc",
       "packages": [
@@ -4533,7 +4533,7 @@
           "web_link": "https://bugs.launchpad.net/ubuntu/+source/alsa-ucm-conf/+bug/2173838"
         },
         {
-          "assignee": null,
+          "assignee": "Chris Chiu",
           "date_closed": null,
           "date_created": "2026-11-10T06:53:22.109455+00:00",
           "importance": "Undecided",
@@ -4605,7 +4605,7 @@
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux/+bug/2173838"
         },
         {
-          "assignee": null,
+          "assignee": "Chris Chiu",
           "date_closed": null,
           "date_created": "2026-11-17T14:44:34.842863+00:00",
           "importance": "Undecided",
@@ -4617,7 +4617,7 @@
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-amd-misc/+bug/2173838"
         },
         {
-          "assignee": null,
+          "assignee": "Chris Chiu",
           "date_closed": null,
           "date_created": "2026-11-10T06:54:52.000294+00:00",
           "importance": "Undecided",
@@ -4629,7 +4629,7 @@
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-firmware-misc/+bug/2173838"
         },
         {
-          "assignee": null,
+          "assignee": "Chris Chiu",
           "date_closed": null,
           "date_created": "2026-11-10T06:54:52.000294+00:00",
           "importance": "Undecided",
@@ -4713,7 +4713,7 @@
           "web_link": "https://bugs.launchpad.net/ubuntu/tenacious/+source/alsa-ucm-conf/+bug/2173838"
         },
         {
-          "assignee": null,
+          "assignee": "Chris Chiu",
           "date_closed": null,
           "date_created": "2026-11-10T06:54:52.000294+00:00",
           "importance": "Undecided",
@@ -7049,9 +7049,58 @@
       ],
       "title": "Missing vendor/product specific ISH firmware for ASUS Vivobook 16 Flip TP3607SA (Lunar Lake)",
       "web_link": "https://bugs.launchpad.net/bugs/2193507"
+    },
+    "2193684": {
+      "date_created": "2026-12-21T21:21:59.348504+00:00",
+      "date_last_updated": "2026-12-21T23:00:59.555281+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2193684,
+      "last_activity_summary": "tags: amd64 apport-bug kernel-daily-bug linux-firmware-daily-bug resolute wayland-session by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-21T23:00:59.555281+00:00",
+      "owner": "Manca \u0160ifrar",
+      "package": "linux-firmware-misc",
+      "packages": [
+        "linux-firmware-misc"
+      ],
+      "tags": [
+        "amd64",
+        "apport-bug",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
+        "resolute",
+        "wayland-session"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-21T21:21:59.348504+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "Confirmed",
+          "target": "linux (Ubuntu)",
+          "target_display": "linux (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux/+bug/2193684"
+        },
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-21T21:48:01.305137+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "Confirmed",
+          "target": "linux-firmware-misc (Ubuntu)",
+          "target_display": "linux-firmware-misc (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-misc/+bug/2193684"
+        }
+      ],
+      "title": "Asus PM5606CGA, SSID 1043:3611 - Internal Speakers Not Working",
+      "web_link": "https://bugs.launchpad.net/bugs/2193684"
     }
   },
-  "last_scan_utc": "2026-12-21T20:46:37.897348+00:00",
+  "last_scan_utc": "2026-12-22T05:30:22.793669+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",

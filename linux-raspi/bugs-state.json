@@ -1282,82 +1282,6 @@
       "title": "Malformed early option 'numa' passed in numa=fake=8",
       "web_link": "https://bugs.launchpad.net/bugs/2166421"
     },
-    "2168109": {
-      "date_created": "2026-09-23T13:50:47.738290+00:00",
-      "date_last_updated": "2026-12-16T11:55:48.209747+00:00",
-      "has_activity_after_incomplete": false,
-      "id": 2168109,
-      "last_activity_summary": "tags: kernel-daily-bug kernel-spammed-resolute-linux-azure-7.3-v2 kernel-spammed-resolute-linux-hwe-7.3-v2 kernel-spammed-stonking-linux-raspi-v2 kernel-spammed-stonking-linux-v2 verification-done-resolute-linux-hwe-7.3 verification-done-stonking-linux verification-done-stonking-linux-raspi verification-needed-resolute-linux-azure-7.3 by ecanepa",
-      "last_activity_time": "2026-12-16T11:55:48.209747+00:00",
-      "owner": "Benjamin Drung",
-      "package": "linux-raspi",
-      "packages": [
-        "linux-raspi"
-      ],
-      "tags": [
-        "kernel-daily-bug",
-        "kernel-spammed-resolute-linux-azure-7.3-v2",
-        "kernel-spammed-resolute-linux-hwe-7.3-v2",
-        "kernel-spammed-stonking-linux-raspi-v2",
-        "kernel-spammed-stonking-linux-v2",
-        "verification-done-resolute-linux-hwe-7.3",
-        "verification-done-stonking-linux",
-        "verification-done-stonking-linux-raspi",
-        "verification-needed-resolute-linux-azure-7.3"
-      ],
-      "tasks": [
-        {
-          "assignee": null,
-          "date_closed": "2026-11-11T09:08:40.624203+00:00",
-          "date_created": "2026-09-23T14:35:27.196171+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": null,
-          "status": "Invalid",
-          "target": "linux-raspi (Ubuntu)",
-          "target_display": "linux-raspi (Ubuntu)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2168109"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-11T09:08:03.801983+00:00",
-          "date_created": "2026-09-23T13:50:47.738290+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": null,
-          "status": "Fix Released",
-          "target": "ubuntu-raspi-settings (Ubuntu)",
-          "target_display": "ubuntu-raspi-settings (Ubuntu)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/+source/ubuntu-raspi-settings/+bug/2168109"
-        },
-        {
-          "assignee": null,
-          "date_closed": null,
-          "date_created": "2026-11-11T09:08:16.561205+00:00",
-          "importance": "Undecided",
-          "is_complete": false,
-          "series": "stonking",
-          "status": "New",
-          "target": "linux-raspi (Ubuntu Stonking)",
-          "target_display": "linux-raspi (Ubuntu Stonking)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/linux-raspi/+bug/2168109"
-        },
-        {
-          "assignee": null,
-          "date_closed": "2026-11-11T09:09:05.713873+00:00",
-          "date_created": "2026-11-11T09:08:16.561205+00:00",
-          "importance": "Undecided",
-          "is_complete": true,
-          "series": "stonking",
-          "status": "Fix Released",
-          "target": "ubuntu-raspi-settings (Ubuntu Stonking)",
-          "target_display": "ubuntu-raspi-settings (Ubuntu Stonking)",
-          "web_link": "https://bugs.launchpad.net/ubuntu/stonking/+source/ubuntu-raspi-settings/+bug/2168109"
-        }
-      ],
-      "title": "brcmfmac firmware files should be included automatically",
-      "web_link": "https://bugs.launchpad.net/bugs/2168109"
-    },
     "2170238": {
       "date_created": "2026-10-08T19:12:47.580099+00:00",
       "date_last_updated": "2026-10-16T10:48:46.896992+00:00",
@@ -4027,11 +3951,11 @@
     },
     "2193643": {
       "date_created": "2026-12-21T12:19:47.463040+00:00",
-      "date_last_updated": "2026-12-21T12:19:47.463040+00:00",
+      "date_last_updated": "2026-12-21T23:05:39.508758+00:00",
       "has_activity_after_incomplete": false,
       "id": 2193643,
-      "last_activity_summary": "bug updated by descombt",
-      "last_activity_time": "2026-12-21T12:19:47.463040+00:00",
+      "last_activity_summary": "tags: apport-bug arm64 arm64-image kernel-daily-bug raspi-image resolute by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-21T23:05:39.508758+00:00",
       "owner": "Thierry Descombes",
       "package": "linux-raspi",
       "packages": [
@@ -4041,6 +3965,7 @@
         "apport-bug",
         "arm64",
         "arm64-image",
+        "kernel-daily-bug",
         "raspi-image",
         "resolute"
       ],
@@ -4062,7 +3987,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2193643"
     }
   },
-  "last_scan_utc": "2026-12-21T20:50:44.202435+00:00",
+  "last_scan_utc": "2026-12-22T05:34:44.075892+00:00",
   "packages": [
     "linux-raspi"
   ]
