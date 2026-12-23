@@ -3985,9 +3985,41 @@
       ],
       "title": "Raspberry Pi 5 Rev 1.2 with MaxLinear MXL86110 Ethernet PHY fails to initialize because macb ignores phy-reset-post-delay",
       "web_link": "https://bugs.launchpad.net/bugs/2193643"
+    },
+    "2193814": {
+      "date_created": "2026-12-22T21:19:28.826603+00:00",
+      "date_last_updated": "2026-12-22T23:06:00.024892+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2193814,
+      "last_activity_summary": "tags: kernel-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-22T23:06:00.024892+00:00",
+      "owner": "Crashbit",
+      "package": "linux-raspi",
+      "packages": [
+        "linux-raspi"
+      ],
+      "tags": [
+        "kernel-daily-bug"
+      ],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-22T21:19:28.826603+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-raspi (Ubuntu)",
+          "target_display": "linux-raspi (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2193814"
+        }
+      ],
+      "title": "[Pi 4] v3d: endless \"Resetting GPU for hang\" loop, runtime PM fixes missing from 7.0.0-1024.24",
+      "web_link": "https://bugs.launchpad.net/bugs/2193814"
     }
   },
-  "last_scan_utc": "2026-12-22T21:17:44.390366+00:00",
+  "last_scan_utc": "2026-12-23T04:47:46.734560+00:00",
   "packages": [
     "linux-raspi"
   ]
