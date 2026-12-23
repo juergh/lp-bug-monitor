@@ -276,13 +276,13 @@
 
 <div class="header">
   <h1>Ubuntu Bug Status — linux-raspi</h1>
-  <p>Generated on 2026-12-23 04:47:46 UTC via <a href="https://github.com/juergh/lp-bug-monitor/actions/workflows/sync.yaml" target="_blank" rel="noopener">GitHub Action</a>.</p>
+  <p>Generated on 2026-12-23 15:32:48 UTC via <a href="https://github.com/juergh/lp-bug-monitor/actions/workflows/sync.yaml" target="_blank" rel="noopener">GitHub Action</a>.</p>
 </div>
 
 <div class="stats-bar">
   <div class="stat-card">
     <div class="label">Total Open Bugs</div>
-    <div class="value" id="stat-total">56</div>
+    <div class="value" id="stat-total">58</div>
   </div>
   <div class="stat-card">
     <div class="label">Source Packages Tracked</div>
@@ -291,7 +291,7 @@
   <div class="stat-card" style="flex: 2;">
     <div class="label">Active Task Status Breakdown</div>
     <div class="summary-chips">
-      <span class="summary-chip"><span class="chip-status badge-new"></span> New: <strong>78</strong></span><span class="summary-chip"><span class="chip-status badge-confirmed"></span> Confirmed: <strong>19</strong></span><span class="summary-chip"><span class="chip-status badge-default"></span> Deferred: <strong>106</strong></span><span class="summary-chip"><span class="chip-status badge-inprogress"></span> In Progress: <strong>4</strong></span><span class="summary-chip"><span class="chip-status badge-inprogress"></span> Triaged: <strong>2</strong></span><span class="summary-chip"><span class="chip-status badge-incomplete"></span> Incomplete: <strong>1</strong></span><span class="summary-chip"><span class="chip-status badge-fixcommitted"></span> Fix Committed: <strong>1</strong></span>
+      <span class="summary-chip"><span class="chip-status badge-new"></span> New: <strong>80</strong></span><span class="summary-chip"><span class="chip-status badge-confirmed"></span> Confirmed: <strong>19</strong></span><span class="summary-chip"><span class="chip-status badge-default"></span> Deferred: <strong>106</strong></span><span class="summary-chip"><span class="chip-status badge-inprogress"></span> In Progress: <strong>4</strong></span><span class="summary-chip"><span class="chip-status badge-inprogress"></span> Triaged: <strong>2</strong></span><span class="summary-chip"><span class="chip-status badge-incomplete"></span> Incomplete: <strong>1</strong></span><span class="summary-chip"><span class="chip-status badge-fixcommitted"></span> Fix Committed: <strong>1</strong></span>
     </div>
   </div>
 </div>
@@ -306,12 +306,12 @@
     </select>
     <select id="filter-series" class="select-filter" onchange="applyFilters()">
       <option value="">All Series (7)</option>
-      <option value="__none__">No nominations (10)</option><option value="bionic">bionic (1)</option><option value="focal">focal (19)</option><option value="jammy">jammy (23)</option><option value="noble">noble (27)</option><option value="resolute">resolute (37)</option><option value="stonking">stonking (22)</option><option value="tenacious">tenacious (21)</option>
+      <option value="__none__">No nominations (12)</option><option value="bionic">bionic (1)</option><option value="focal">focal (19)</option><option value="jammy">jammy (23)</option><option value="noble">noble (27)</option><option value="resolute">resolute (37)</option><option value="stonking">stonking (22)</option><option value="tenacious">tenacious (21)</option>
     </select>
     <select id="filter-status" class="select-filter" onchange="applyFilters()">
       <option value="">All Open Statuses</option>
       <option value="__info_added__">⚠️ Needs Review (Info Added)</option>
-      <option value="confirmed">Confirmed (19)</option><option value="deferred">Deferred (106)</option><option value="fix committed">Fix Committed (1)</option><option value="in progress">In Progress (4)</option><option value="incomplete">Incomplete (1)</option><option value="new">New (78)</option><option value="triaged">Triaged (2)</option>
+      <option value="confirmed">Confirmed (19)</option><option value="deferred">Deferred (106)</option><option value="fix committed">Fix Committed (1)</option><option value="in progress">In Progress (4)</option><option value="incomplete">Incomplete (1)</option><option value="new">New (80)</option><option value="triaged">Triaged (2)</option>
     </select>
   </div>
   <div class="action-group">
@@ -338,6 +338,152 @@
     </thead>
     <tbody id="bugs-tbody">
       
+        <tr class="bug-row" id="row-2193873" onclick="toggleDetails(2193873)"
+            data-bugid="2193873" data-package="linux-raspi"
+            data-packages="[&quot;linux-raspi&quot;]"
+            data-series="[]"
+            data-flame="3" data-info-added="false"
+            data-statuses="[&quot;new&quot;]" data-created="2026-12-23T14:13:13.348352+00:00" data-lastact="2026-12-23T14:13:13.348352+00:00">
+            <td class="col-toggle"><span class="toggle-icon" id="toggle-2193873">▶</span></td>
+            <td class="col-flame" title="Hot (Active within 48h · Undecided importance)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
+            <td class="col-id font-mono">
+                <a href="https://bugs.launchpad.net/bugs/2193873" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2193873</a>
+            </td>
+            <td class="col-title" title="[Raspberry Pi 5] Unreclaimable slab memory leak in dmaengine-unmap-2 via dw_axi_dmac (1f00188000.dma) during md RAID5 writes leading to OOM">[Raspberry Pi 5] Unreclaimable slab memory leak in dmaengine-unmap-2 via dw_axi_dmac (1f00188000.dma) during md RAID5 writes leading to OOM</td>
+            <td class="col-package font-mono"><span class="package-pill">linux-raspi</span></td>
+            <td class="col-tasks">
+                <div class="tasks-summary-wrap">
+                    <span class="task-count-pill"><strong class="text-orange">1 Open</strong> / <span class="text-gray">0 Closed</span></span>
+                    <div class="status-badges-group"><span class="status-badge badge-new">New</span></div>
+                </div>
+            </td>
+            <td class="col-created font-mono">2026-12-23 14:13</td>
+            <td class="col-activity font-mono" title="bug updated by pilotpaul">2026-12-23 14:13</td>
+        </tr>
+        <tr class="details-row" id="details-2193873" style="display: none;">
+            <td colspan="8">
+                <div class="details-panel">
+                    <div class="details-grid">
+                        <div class="details-tasks-card">
+                            <h4>Target Tasks (1 total)</h4>
+                            <table class="subtable">
+                                <thead>
+                                    <tr>
+                                        <th>Target</th>
+                                        <th>Status</th>
+                                        <th>Importance</th>
+                                        <th>Assignee</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="font-mono">linux-raspi (Ubuntu)</td><td><span class="status-badge badge-new">New</span></td><td>Undecided</td><td>Unassigned</td><td><a href="https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2193873" target="_blank" rel="noopener" class="link-ext">Launchpad ↗</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="details-meta-card">
+                            <h4>Bug Details</h4>
+                            <div class="meta-item"><strong>Reporter:</strong> <span>Paul Dooley</span></div>
+                            <div class="meta-item">
+                                <strong>Created:</strong>
+                                <span class="font-mono">2026-12-23 14:13</span>
+                            </div>
+                            <div class="meta-item">
+                                <strong>Last Updated:</strong>
+                                <span class="font-mono">2026-12-23 14:13</span>
+                            </div>
+                            <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by pilotpaul</span></div>
+                            <div class="meta-item">
+                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (Active within 48h · Undecided importance))</span>
+                            </div>
+                            
+                            <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
+                            <div class="meta-item"><strong>Active Targets:</strong>
+                                <span class="text-sm">linux-raspi (Ubuntu)</span>
+                            </div>
+                            <div class="meta-item"><strong>Tags:</strong>
+                                <div class="tags-wrap"><span class="tag-pill">apport-bug</span><span class="tag-pill">arm64</span><span class="tag-pill">kernel-bug</span><span class="tag-pill">raspi</span><span class="tag-pill">regression</span><span class="tag-pill">resolute</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        
+
+        <tr class="bug-row" id="row-2193858" onclick="toggleDetails(2193858)"
+            data-bugid="2193858" data-package="linux-raspi"
+            data-packages="[&quot;linux-raspi&quot;]"
+            data-series="[]"
+            data-flame="3" data-info-added="false"
+            data-statuses="[&quot;new&quot;]" data-created="2026-12-23T11:29:18.242130+00:00" data-lastact="2026-12-23T11:29:18.242130+00:00">
+            <td class="col-toggle"><span class="toggle-icon" id="toggle-2193858">▶</span></td>
+            <td class="col-flame" title="Hot (Active within 48h · Undecided importance)"><span class="flame-tier flame-3">🔥🔥🔥</span></td>
+            <td class="col-id font-mono">
+                <a href="https://bugs.launchpad.net/bugs/2193858" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2193858</a>
+            </td>
+            <td class="col-title" title="Pi 3B: 7.0 bcm2710-rpi-3-b.dtb uses brcm,bcm2708-usb, so dwc2 never binds and there is no USB">Pi 3B: 7.0 bcm2710-rpi-3-b.dtb uses brcm,bcm2708-usb, so dwc2 never binds and there is no USB</td>
+            <td class="col-package font-mono"><span class="package-pill">linux-raspi</span></td>
+            <td class="col-tasks">
+                <div class="tasks-summary-wrap">
+                    <span class="task-count-pill"><strong class="text-orange">1 Open</strong> / <span class="text-gray">0 Closed</span></span>
+                    <div class="status-badges-group"><span class="status-badge badge-new">New</span></div>
+                </div>
+            </td>
+            <td class="col-created font-mono">2026-12-23 11:29</td>
+            <td class="col-activity font-mono" title="bug updated by peterdowley">2026-12-23 11:29</td>
+        </tr>
+        <tr class="details-row" id="details-2193858" style="display: none;">
+            <td colspan="8">
+                <div class="details-panel">
+                    <div class="details-grid">
+                        <div class="details-tasks-card">
+                            <h4>Target Tasks (1 total)</h4>
+                            <table class="subtable">
+                                <thead>
+                                    <tr>
+                                        <th>Target</th>
+                                        <th>Status</th>
+                                        <th>Importance</th>
+                                        <th>Assignee</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="font-mono">linux-raspi (Ubuntu)</td><td><span class="status-badge badge-new">New</span></td><td>Undecided</td><td>Unassigned</td><td><a href="https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2193858" target="_blank" rel="noopener" class="link-ext">Launchpad ↗</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="details-meta-card">
+                            <h4>Bug Details</h4>
+                            <div class="meta-item"><strong>Reporter:</strong> <span>Peter Dowley</span></div>
+                            <div class="meta-item">
+                                <strong>Created:</strong>
+                                <span class="font-mono">2026-12-23 11:29</span>
+                            </div>
+                            <div class="meta-item">
+                                <strong>Last Updated:</strong>
+                                <span class="font-mono">2026-12-23 11:29</span>
+                            </div>
+                            <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by peterdowley</span></div>
+                            <div class="meta-item">
+                                <strong>Heat:</strong> <span>🔥🔥🔥 (Hot (Active within 48h · Undecided importance))</span>
+                            </div>
+                            
+                            <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
+                            <div class="meta-item"><strong>Active Targets:</strong>
+                                <span class="text-sm">linux-raspi (Ubuntu)</span>
+                            </div>
+                            <div class="meta-item"><strong>Tags:</strong>
+                                <div class="tags-wrap"><span class="tag-pill">apport-bug</span><span class="tag-pill">arm64</span><span class="tag-pill">arm64-image</span><span class="tag-pill">cloud-image</span><span class="tag-pill">raspi-image</span><span class="tag-pill">resolute</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        
+
         <tr class="bug-row" id="row-2193814" onclick="toggleDetails(2193814)"
             data-bugid="2193814" data-package="linux-raspi"
             data-packages="[&quot;linux-raspi&quot;]"
@@ -710,7 +856,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2026-06-08T22:03:11.547910+00:00" data-lastact="2026-12-16T02:51:37.115388+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2155978">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 7.1d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 7.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2155978" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2155978</a>
             </td>
@@ -759,7 +905,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-raspi (Ubuntu Resolute): status: Confirmed by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.1d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 7.5d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -783,7 +929,7 @@
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;, &quot;new&quot;]" data-created="2026-03-18T18:47:36.734414+00:00" data-lastact="2026-12-14T16:43:54.497771+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2144811">▶</span></td>
-            <td class="col-flame" title="Warm (Medium importance · Active 8.5d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (Medium importance · Active 9.0d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2144811" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2144811</a>
             </td>
@@ -832,7 +978,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-raspi (Ubuntu Noble): assignee: Canonical Kernel Team (canonical-kernel-team) by agherzan</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 8.5d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (Medium importance · Active 9.0d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>noble</span></div>
@@ -929,7 +1075,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T19:11:23.006002+00:00" data-lastact="2026-12-05T15:41:43.275197+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2186982">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 17.5d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.0d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2186982" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2186982</a>
             </td>
@@ -978,7 +1124,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux.kernel-team-break-fix-verified-agent linux.kernel-team-severity-assessed-agent by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 17.5d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.0d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1002,7 +1148,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T16:40:57.314883+00:00" data-lastact="2026-12-05T11:39:08.395158+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2185797">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 17.7d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.2d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2185797" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2185797</a>
             </td>
@@ -1051,7 +1197,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 17.7d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.2d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1075,7 +1221,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T16:30:00.472465+00:00" data-lastact="2026-12-05T11:27:53.178708+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2185678">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 17.7d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.2d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2185678" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2185678</a>
             </td>
@@ -1124,7 +1270,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 17.7d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.2d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1148,7 +1294,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T16:43:02.572370+00:00" data-lastact="2026-12-05T05:01:50.764016+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2185800">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.0d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.4d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2185800" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2185800</a>
             </td>
@@ -1197,7 +1343,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.0d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.4d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1221,7 +1367,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T15:26:07.564467+00:00" data-lastact="2026-12-05T04:39:34.582269+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2184799">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.0d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.5d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2184799" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2184799</a>
             </td>
@@ -1270,7 +1416,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug linux-lts-quantal.not-ue linux-lts-saucy.not-ue by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.0d ago · Wishlist importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.5d ago · Wishlist importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1294,7 +1440,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T16:39:22.394347+00:00" data-lastact="2026-12-05T03:41:34.527434+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2185795">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.0d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.5d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2185795" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2185795</a>
             </td>
@@ -1343,7 +1489,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.0d ago · Wishlist importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.5d ago · Wishlist importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1367,7 +1513,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T16:44:46.897010+00:00" data-lastact="2026-12-05T02:23:43.313786+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2185801">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.1d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.5d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2185801" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2185801</a>
             </td>
@@ -1416,7 +1562,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.1d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.5d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1440,7 +1586,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T19:07:50.015304+00:00" data-lastact="2026-12-04T23:39:45.910629+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2186967">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.2d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.7d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2186967" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2186967</a>
             </td>
@@ -1489,7 +1635,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.2d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.7d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1586,7 +1732,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T19:50:22.976617+00:00" data-lastact="2026-12-04T22:29:37.698592+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187226">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.3d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.7d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187226" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187226</a>
             </td>
@@ -1635,7 +1781,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.3d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.7d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1805,7 +1951,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T22:35:13.029299+00:00" data-lastact="2026-12-04T21:31:40.213568+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2188783">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 18.3d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 18.8d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2188783" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2188783</a>
             </td>
@@ -1854,7 +2000,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.3d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 18.8d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -1951,7 +2097,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-12-03T23:44:58.826215+00:00" data-lastact="2026-12-03T23:46:18.840720+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2189556">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.2d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 19.7d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2189556" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2189556</a>
             </td>
@@ -2000,7 +2146,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.2d ago · Wishlist importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.7d ago · Wishlist importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>jammy, noble, resolute, stonking, tenacious</span></div>
@@ -2024,7 +2170,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-12-03T19:59:34.292176+00:00" data-lastact="2026-12-03T23:12:16.556013+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187292">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.2d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 19.7d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187292" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187292</a>
             </td>
@@ -2073,7 +2219,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.2d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.7d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>jammy, noble, resolute, stonking, tenacious</span></div>
@@ -2097,7 +2243,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-12-03T19:43:50.481676+00:00" data-lastact="2026-12-03T19:45:43.455795+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2187194">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.4d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 19.8d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2187194" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2187194</a>
             </td>
@@ -2146,7 +2292,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.4d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.8d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>jammy, noble, resolute, stonking, tenacious</span></div>
@@ -2170,7 +2316,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-12-03T15:24:34.810884+00:00" data-lastact="2026-12-03T15:26:01.598808+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2184790">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.6d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 20.0d ago · Wishlist importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2184790" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2184790</a>
             </td>
@@ -2219,7 +2365,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.6d ago · Wishlist importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 20.0d ago · Wishlist importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>jammy, noble, resolute, stonking, tenacious</span></div>
@@ -2243,7 +2389,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;deferred&quot;]" data-created="2026-12-03T15:09:56.717243+00:00" data-lastact="2026-12-03T15:11:35.714232+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2184584">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.6d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 20.0d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2184584" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2184584</a>
             </td>
@@ -2292,7 +2438,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.6d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 20.0d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal, jammy, noble, resolute, stonking, tenacious</span></div>
@@ -2389,7 +2535,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-12-03T13:57:13.347108+00:00" data-lastact="2026-12-03T13:58:52.027732+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2183645">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 19.6d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 20.1d ago · Low importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2183645" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2183645</a>
             </td>
@@ -2438,7 +2584,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by bug-importer</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 19.6d ago · Low importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 20.1d ago · Low importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -2462,7 +2608,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-07-29T06:22:14.653878+00:00" data-lastact="2026-12-02T03:23:27.899564+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2162033">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 21.1d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 21.5d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2162033" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2162033</a>
             </td>
@@ -2511,7 +2657,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>attachment added: Output from lspci -vvnn after the Dec. 01 failure https://bugs.launchpad.net/ubuntu/+source/linux-raspi/+bug/2162033/+attachment/6022714/+files/lspci.txt by bpmartin20</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 21.1d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 21.5d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -2535,7 +2681,7 @@
             data-flame="1" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;, &quot;new&quot;]" data-created="2025-12-04T14:59:33.158844+00:00" data-lastact="2026-11-30T11:52:28.874972+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2133877">▶</span></td>
-            <td class="col-flame" title="Moderate (Active 22.7d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
+            <td class="col-flame" title="Moderate (Active 23.2d ago · Undecided importance)"><span class="flame-tier flame-1">🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2133877" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2133877</a>
             </td>
@@ -2584,7 +2730,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug task added: linux-raspi (Ubuntu Resolute) by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 22.7d ago · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>🔥 (Moderate (Active 23.2d ago · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -2608,7 +2754,7 @@
             data-flame="2" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;, &quot;new&quot;]" data-created="2026-06-22T10:19:38.437486+00:00" data-lastact="2026-11-27T23:13:59.811917+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2157789">▶</span></td>
-            <td class="col-flame" title="Warm (High importance · Active 25.2d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
+            <td class="col-flame" title="Warm (High importance · Active 25.7d ago)"><span class="flame-tier flame-2">🔥🔥</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2157789" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2157789</a>
             </td>
@@ -2657,7 +2803,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug task added: rust-threecpio (Ubuntu) by bdrung</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 25.2d ago))</span>
+                                <strong>Heat:</strong> <span>🔥🔥 (Warm (High importance · Active 25.7d ago))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -2681,7 +2827,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2026-09-03T21:47:36.894180+00:00" data-lastact="2026-11-16T17:49:54.216067+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2166421">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 36d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 37d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2166421" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2166421</a>
             </td>
@@ -2730,7 +2876,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-raspi (Ubuntu Resolute): status: Confirmed by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 36d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 37d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -2754,7 +2900,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-11-02T10:56:43.874145+00:00" data-lastact="2026-11-15T16:59:11.869710+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2172746">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 37d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 38d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2172746" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2172746</a>
             </td>
@@ -2803,7 +2949,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by clambin</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 37d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 38d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute</span></div>
@@ -2827,7 +2973,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2026-11-11T03:06:51.350965+00:00" data-lastact="2026-11-14T20:57:23.867399+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2173959">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 38d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 39d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2173959" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2173959</a>
             </td>
@@ -2876,7 +3022,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>linux-raspi (Ubuntu): status: Confirmed by janitor</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 38d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 39d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -3265,7 +3411,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;new&quot;]" data-created="2026-11-08T15:19:08.002534+00:00" data-lastact="2026-11-09T19:03:08.714919+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2173687">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 43d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 44d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2173687" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2173687</a>
             </td>
@@ -3314,7 +3460,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by ubuntu-kernel-bot</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 43d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 44d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>None (distro only)</span></div>
@@ -3995,7 +4141,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2024-04-24T18:56:25.890986+00:00" data-lastact="2026-05-14T17:28:12.911157+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-2063365">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 222d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 223d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/2063365" target="_blank" rel="noopener" onclick="event.stopPropagation()">#2063365</a>
             </td>
@@ -4044,7 +4190,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug task added: linux-raspi (Ubuntu Stonking) by oreiche</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 222d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 223d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>resolute, stonking</span></div>
@@ -4214,7 +4360,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2020-10-20T06:45:00.495524+00:00" data-lastact="2025-04-18T18:05:07.398548+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-1900663">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 613d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 614d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/1900663" target="_blank" rel="noopener" onclick="event.stopPropagation()">#1900663</a>
             </td>
@@ -4263,7 +4409,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>tags: kernel-daily-bug by juergh</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 613d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 614d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>focal</span></div>
@@ -4360,7 +4506,7 @@
             data-flame="0" data-info-added="false"
             data-statuses="[&quot;confirmed&quot;]" data-created="2020-05-05T07:04:06.576524+00:00" data-lastact="2020-08-28T01:37:35.914525+00:00">
             <td class="col-toggle"><span class="toggle-icon" id="toggle-1876862">▶</span></td>
-            <td class="col-flame" title="Cold (Inactive 2308d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
+            <td class="col-flame" title="Cold (Inactive 2309d · Undecided importance)"><span class="flame-tier flame-0">—</span></td>
             <td class="col-id font-mono">
                 <a href="https://bugs.launchpad.net/bugs/1876862" target="_blank" rel="noopener" onclick="event.stopPropagation()">#1876862</a>
             </td>
@@ -4409,7 +4555,7 @@
                             </div>
                             <div class="meta-item"><strong>Last Activity:</strong> <span>bug updated by knitzsche</span></div>
                             <div class="meta-item">
-                                <strong>Heat:</strong> <span>— (Cold (Inactive 2308d · Undecided importance))</span>
+                                <strong>Heat:</strong> <span>— (Cold (Inactive 2309d · Undecided importance))</span>
                             </div>
                             
                             <div class="meta-item"><strong>Open Series:</strong> <span>bionic</span></div>
