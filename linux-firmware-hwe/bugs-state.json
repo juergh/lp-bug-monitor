@@ -1074,7 +1074,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2170922"
     }
   },
-  "last_scan_utc": "2026-12-26T04:35:38.368272+00:00",
+  "last_scan_utc": "2026-12-26T14:42:07.563960+00:00",
   "packages": [
     "linux-firmware-hwe",
     "linux-firmware-hwe-amd-graphics",
