@@ -7172,9 +7172,39 @@
       ],
       "title": "Add Cirrus CS35L63 amp and CS42L45 SDCA codec firmware for some Dell platforms",
       "web_link": "https://bugs.launchpad.net/bugs/2194036"
+    },
+    "2194278": {
+      "date_created": "2026-12-26T23:54:27.636631+00:00",
+      "date_last_updated": "2026-12-26T23:54:27.636631+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2194278,
+      "last_activity_summary": "bug updated by arpy222",
+      "last_activity_time": "2026-12-26T23:54:27.636631+00:00",
+      "owner": "Boros \u00c1rp\u00e1d",
+      "package": "linux-firmware-misc",
+      "packages": [
+        "linux-firmware-misc"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": null,
+          "date_closed": null,
+          "date_created": "2026-12-26T23:54:27.636631+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-firmware-misc (Ubuntu)",
+          "target_display": "linux-firmware-misc (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-misc/+bug/2194278"
+        }
+      ],
+      "title": "[SRU] Backport linux-firmware 173d4852 (Cirrus CS35L54 tuning) to fix speaker white noise on HP EliteBook X Flip G1i (103c:8d86)",
+      "web_link": "https://bugs.launchpad.net/bugs/2194278"
     }
   },
-  "last_scan_utc": "2026-12-26T23:22:51.810320+00:00",
+  "last_scan_utc": "2026-12-27T04:14:38.028718+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
