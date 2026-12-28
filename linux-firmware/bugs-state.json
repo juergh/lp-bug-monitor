@@ -7175,17 +7175,20 @@
     },
     "2194278": {
       "date_created": "2026-12-26T23:54:27.636631+00:00",
-      "date_last_updated": "2026-12-26T23:54:27.636631+00:00",
+      "date_last_updated": "2026-12-27T23:00:51.146584+00:00",
       "has_activity_after_incomplete": false,
       "id": 2194278,
-      "last_activity_summary": "bug updated by arpy222",
-      "last_activity_time": "2026-12-26T23:54:27.636631+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-27T23:00:51.146584+00:00",
       "owner": "Boros \u00c1rp\u00e1d",
       "package": "linux-firmware-misc",
       "packages": [
         "linux-firmware-misc"
       ],
-      "tags": [],
+      "tags": [
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug"
+      ],
       "tasks": [
         {
           "assignee": null,
@@ -7204,7 +7207,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2194278"
     }
   },
-  "last_scan_utc": "2026-12-27T20:20:44.181515+00:00",
+  "last_scan_utc": "2026-12-28T04:43:35.703294+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
