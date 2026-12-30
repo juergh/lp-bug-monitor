@@ -7205,9 +7205,51 @@
       ],
       "title": "[SRU] Backport linux-firmware 173d4852 (Cirrus CS35L54 tuning) to fix speaker white noise on HP EliteBook X Flip G1i (103c:8d86)",
       "web_link": "https://bugs.launchpad.net/bugs/2194278"
+    },
+    "2194622": {
+      "date_created": "2026-12-30T10:23:16.112314+00:00",
+      "date_last_updated": "2026-12-30T10:26:25.591909+00:00",
+      "has_activity_after_incomplete": false,
+      "id": 2194622,
+      "last_activity_summary": "description: BugLink: https://bugs.launchpad.net/bugs/2194622\n\n[ Impact ]\n\nThe Apple Pro Display XDR (6016\u00d73384) is a monitor whose DisplayID exposes a 2\u00d71 tiled layout (two 3008\u00d73384 halves). Each tile is handled by a single DP SST stream. When tunneling through USB4, it requires 2 DP tunnels coordinating with each other to work. Because of this nature, several issues are exposed when we were testing this monitor on AMD platforms. This includes issues in DMCUB, thunderbolt drivers, and amdgpu drivers.\n\n[ Fix ]\n\nFor DMCUB firmware, this monitor exposes a  race condition regarding its HPD logic. This impacts DCN35 (Strix, also some of the Gorgon Point), DCN351 (Strix Halo, Gorgon Halo), and DCN42. To fix this, update the DMCUB to the following commit or later:\n\n- https://gitlab.com/kernel-firmware/linux-firmware/-/commit/c308228581d7b6bc2b861da94147eff1e9309cc0\n\nFor thunderbolt driver, it needs changes regarding DP resource managements:\n\n- https://lore<email address hidden>/\n\nFor amdgpu driver, it needs to treat both tiles as a single monitor (i.e. DRM connector), even though they are 2 separate DP tunnels. There's also needs a quirk to disable FEC for it to work:\n\n- https://<email address hidden>/\n- https://<email address hidden>/\n\n[ Test plan ]\n\nTest the Apple Display:\n\n1. Boot with the said firmware.\n2. Connect the said display.\n3. Check that the affected link does not enable FEC, by looking at bit 0 of DPCD 0h00120\n4. When plug in the panel, 2 DP tunnels should appear. Make sure the second new path waits for the first to settle, showing message like \"DP tunnel activation in progress, deferring\".\n5. Suspend and resume the system, make sure the monitor works.\n5. Power off and then power on the system. Again, make sure the monitor works.\n\nTest DP MST regression:\n\n5. Plug in a USB4 dock supporting DP MST, connect at least 2 monitors on the dock and make sure they work before and after suspend and resume.\n6. Power off and power on the system again, make sure the topology works.\n\n[ Where problems could occur ]\n\n- The amdgpu change is monitor-specific and should only take effect on the monitor.\n- The DMCUB firmware is opaque firmware blobs, and impacts platforms with DCN35/DCN351 asics.\n- The major impact would be the thunderbolt driver. This impacts the timing of DP resource allocations and management.\n\n[ Additional information ]\n\nThe commit updates firmware for DCN35, DCN351, and DCN42, among which the DCN42 is new to Stonking and is under enablement. The plan is to fold the update to DCN42 to the firmware SRU introducing it, and cover update for DCN35 and DCN351 in this SRU. by 0xff07",
+      "last_activity_time": "2026-12-30T10:26:25.591909+00:00",
+      "owner": "Leo Lin",
+      "package": "linux-firmware-amd-graphics",
+      "packages": [
+        "linux-firmware-amd-graphics"
+      ],
+      "tags": [],
+      "tasks": [
+        {
+          "assignee": "Leo Lin",
+          "date_closed": null,
+          "date_created": "2026-12-30T10:23:34.398380+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-firmware-amd-graphics (Ubuntu)",
+          "target_display": "linux-firmware-amd-graphics (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-firmware-amd-graphics/+bug/2194622"
+        },
+        {
+          "assignee": "Leo Lin",
+          "date_closed": null,
+          "date_created": "2026-12-30T10:23:16.112314+00:00",
+          "importance": "Undecided",
+          "is_complete": false,
+          "series": null,
+          "status": "New",
+          "target": "linux-oem-7.3 (Ubuntu)",
+          "target_display": "linux-oem-7.3 (Ubuntu)",
+          "web_link": "https://bugs.launchpad.net/ubuntu/+source/linux-oem-7.3/+bug/2194622"
+        }
+      ],
+      "title": "[SRU] Fix Apple Pro Display XDR on AMD platforms",
+      "web_link": "https://bugs.launchpad.net/bugs/2194622"
     }
   },
-  "last_scan_utc": "2026-12-30T01:10:50.851443+00:00",
+  "last_scan_utc": "2026-12-30T11:32:30.670944+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
