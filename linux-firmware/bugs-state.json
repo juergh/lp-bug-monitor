@@ -4500,11 +4500,11 @@
     },
     "2173838": {
       "date_created": "2026-11-10T06:53:22.109455+00:00",
-      "date_last_updated": "2026-12-21T21:24:48.775923+00:00",
+      "date_last_updated": "2026-12-30T21:48:17.131911+00:00",
       "has_activity_after_incomplete": false,
       "id": 2173838,
-      "last_activity_summary": "linux (Ubuntu Tenacious): assignee: Chris Chiu (mschiu77) by anthonywong",
-      "last_activity_time": "2026-12-21T21:24:48.775923+00:00",
+      "last_activity_summary": "linux-oem-7.3 (Ubuntu Resolute): status: Fix Committed by mehmetbasaran",
+      "last_activity_time": "2026-12-30T21:48:17.131911+00:00",
       "owner": "Chris Chiu",
       "package": "linux-firmware-amd-misc",
       "packages": [
@@ -4635,7 +4635,7 @@
           "importance": "Undecided",
           "is_complete": false,
           "series": "resolute",
-          "status": "In Progress",
+          "status": "Fix Committed",
           "target": "linux-oem-7.3 (Ubuntu Resolute)",
           "target_display": "linux-oem-7.3 (Ubuntu Resolute)",
           "web_link": "https://bugs.launchpad.net/ubuntu/resolute/+source/linux-oem-7.3/+bug/2173838"
@@ -7208,17 +7208,20 @@
     },
     "2194622": {
       "date_created": "2026-12-30T10:23:16.112314+00:00",
-      "date_last_updated": "2026-12-30T10:26:25.591909+00:00",
+      "date_last_updated": "2026-12-30T23:01:00.424650+00:00",
       "has_activity_after_incomplete": false,
       "id": 2194622,
-      "last_activity_summary": "description: BugLink: https://bugs.launchpad.net/bugs/2194622\n\n[ Impact ]\n\nThe Apple Pro Display XDR (6016\u00d73384) is a monitor whose DisplayID exposes a 2\u00d71 tiled layout (two 3008\u00d73384 halves). Each tile is handled by a single DP SST stream. When tunneling through USB4, it requires 2 DP tunnels coordinating with each other to work. Because of this nature, several issues are exposed when we were testing this monitor on AMD platforms. This includes issues in DMCUB, thunderbolt drivers, and amdgpu drivers.\n\n[ Fix ]\n\nFor DMCUB firmware, this monitor exposes a  race condition regarding its HPD logic. This impacts DCN35 (Strix, also some of the Gorgon Point), DCN351 (Strix Halo, Gorgon Halo), and DCN42. To fix this, update the DMCUB to the following commit or later:\n\n- https://gitlab.com/kernel-firmware/linux-firmware/-/commit/c308228581d7b6bc2b861da94147eff1e9309cc0\n\nFor thunderbolt driver, it needs changes regarding DP resource managements:\n\n- https://lore<email address hidden>/\n\nFor amdgpu driver, it needs to treat both tiles as a single monitor (i.e. DRM connector), even though they are 2 separate DP tunnels. There's also needs a quirk to disable FEC for it to work:\n\n- https://<email address hidden>/\n- https://<email address hidden>/\n\n[ Test plan ]\n\nTest the Apple Display:\n\n1. Boot with the said firmware.\n2. Connect the said display.\n3. Check that the affected link does not enable FEC, by looking at bit 0 of DPCD 0h00120\n4. When plug in the panel, 2 DP tunnels should appear. Make sure the second new path waits for the first to settle, showing message like \"DP tunnel activation in progress, deferring\".\n5. Suspend and resume the system, make sure the monitor works.\n5. Power off and then power on the system. Again, make sure the monitor works.\n\nTest DP MST regression:\n\n5. Plug in a USB4 dock supporting DP MST, connect at least 2 monitors on the dock and make sure they work before and after suspend and resume.\n6. Power off and power on the system again, make sure the topology works.\n\n[ Where problems could occur ]\n\n- The amdgpu change is monitor-specific and should only take effect on the monitor.\n- The DMCUB firmware is opaque firmware blobs, and impacts platforms with DCN35/DCN351 asics.\n- The major impact would be the thunderbolt driver. This impacts the timing of DP resource allocations and management.\n\n[ Additional information ]\n\nThe commit updates firmware for DCN35, DCN351, and DCN42, among which the DCN42 is new to Stonking and is under enablement. The plan is to fold the update to DCN42 to the firmware SRU introducing it, and cover update for DCN35 and DCN351 in this SRU. by 0xff07",
-      "last_activity_time": "2026-12-30T10:26:25.591909+00:00",
+      "last_activity_summary": "tags: kernel-daily-bug linux-firmware-daily-bug by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-30T23:01:00.424650+00:00",
       "owner": "Leo Lin",
       "package": "linux-firmware-amd-graphics",
       "packages": [
         "linux-firmware-amd-graphics"
       ],
-      "tags": [],
+      "tags": [
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug"
+      ],
       "tasks": [
         {
           "assignee": "Leo Lin",
@@ -7249,7 +7252,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2194622"
     }
   },
-  "last_scan_utc": "2026-12-30T19:00:29.239804+00:00",
+  "last_scan_utc": "2026-12-31T00:52:47.360085+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
