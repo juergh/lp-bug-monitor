@@ -7253,11 +7253,11 @@
     },
     "2194706": {
       "date_created": "2026-12-31T03:08:31.380451+00:00",
-      "date_last_updated": "2026-12-31T03:22:02.953129+00:00",
+      "date_last_updated": "2026-12-31T23:00:51.588544+00:00",
       "has_activity_after_incomplete": false,
       "id": 2194706,
-      "last_activity_summary": "attachment added: intel-ipu-firmware.conf https://bugs.launchpad.net/ubuntu/+source/linux-firmware-intel-graphics/+bug/2194706/+attachment/6032769/+files/intel-ipu-firmware.conf by kchsieh",
-      "last_activity_time": "2026-12-31T03:22:02.953129+00:00",
+      "last_activity_summary": "tags: amd64 apport-bug kernel-daily-bug linux-firmware-daily-bug resolute wayland-session by ubuntu-kernel-bot",
+      "last_activity_time": "2026-12-31T23:00:51.588544+00:00",
       "owner": "Kai-Chuan Hsieh",
       "package": "linux-firmware-intel-graphics",
       "packages": [
@@ -7266,6 +7266,8 @@
       "tags": [
         "amd64",
         "apport-bug",
+        "kernel-daily-bug",
+        "linux-firmware-daily-bug",
         "resolute",
         "wayland-session"
       ],
@@ -7287,7 +7289,7 @@
       "web_link": "https://bugs.launchpad.net/bugs/2194706"
     }
   },
-  "last_scan_utc": "2026-12-31T19:29:33.067520+00:00",
+  "last_scan_utc": "2027-01-01T01:11:04.731763+00:00",
   "packages": [
     "linux-firmware",
     "linux-firmware-amd-graphics",
